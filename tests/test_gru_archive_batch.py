@@ -11,7 +11,7 @@ import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import gru_archive_batch as batch
-from gru_history_merge import merge_gru
+from gru_history_merge import merge_gru, merge_daily_latest_coordinates
 from gru_backfill_checkpoint import choose_batch, plan_hash
 from gru_collect_staged import collect
 
@@ -104,3 +104,18 @@ def test_collection_rejects_incomplete_and_verifies_full_checkpoint():
              'digest': 'sha256:' + checksum, 'state': 'uploaded'}
     frame, actual = collect(plan, [asset], lambda _: raw, 2013)
     assert actual == key and len(frame) == 365
+
+
+def test_daily_merge_selects_current_coordinates_and_preserves_other_stations():
+    old = pd.DataFrame({'站號': ['A', 'A', 'A', 'B'], '日期': ['2013-01-01'] * 4,
+                        '站名': ['old'] * 4, 'lat': [24., 24., 23., 25.],
+                        'lon': [121., 121., 120., 122.], 'BlastGRU-TW': [1., 2., 3., 4.]})
+    new = pd.DataFrame({'站號': ['A'], '日期': ['2013-01-01'], '站名': ['trial'],
+                        'lat': [24.], 'lon': [121.], 'BlastGRU-TW': [5.]})
+    stations = pd.DataFrame({'站號': ['A'], '站名': ['current'], 'lat': [24.], 'lon': [121.]})
+    merged = merge_daily_latest_coordinates(old, new, stations).set_index('站號')
+    assert len(merged) == 2 and merged.loc['A', '站名'] == 'current'
+    assert merged.loc['A', 'BlastGRU-TW'] == 5. and merged.loc['B', 'BlastGRU-TW'] == 4.
+    new.loc[0, 'lat'] = 23.
+    with pytest.raises(ValueError, match='latest coordinates'):
+        merge_daily_latest_coordinates(old, new, stations)
