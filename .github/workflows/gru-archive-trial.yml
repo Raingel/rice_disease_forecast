@@ -1,0 +1,37 @@
+name: GRU historical archive trial
+on:
+  workflow_dispatch:
+    inputs:
+      station:
+        description: Station ID for the isolated 2013 cross-year trial
+        required: true
+        default: '466881'
+permissions:
+  contents: read
+jobs:
+  trial:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts/gru_archive_trial.py
+            models/230127_GRU/predictor.py
+            models/230127_GRU/230126.h5
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+      - name: Install model dependencies
+        run: pip install pandas==2.2.2 numpy==1.26.4 tensorflow==2.15.1 tensorflow-addons==0.23.0 matplotlib==3.9.0 requests==2.32.3
+      - name: Run cross-year sample without publishing forecasts
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          TRIAL_STATION: ${{ inputs.station }}
+        run: python scripts/gru_archive_trial.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: gru-archive-trial
+          path: output/gru_archive_trial/
+          if-no-files-found: error
