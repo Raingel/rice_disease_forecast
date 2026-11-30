@@ -1,6 +1,19 @@
 name: GRU archive batch trial
 on:
   workflow_dispatch:
+    inputs:
+      start:
+        description: First prediction date
+        required: true
+        default: '2013-01-01'
+      end:
+        description: Last prediction date
+        required: true
+        default: '2013-12-31'
+      stations:
+        description: Space-separated station IDs (maximum 10)
+        required: true
+        default: '466881 12J990'
 permissions:
   contents: read
 jobs:
@@ -21,10 +34,15 @@ jobs:
           python-version: '3.10'
       - name: Install model dependencies
         run: pip install pandas==2.2.2 numpy==1.26.4 tensorflow==2.15.1 tensorflow-addons==0.23.0 matplotlib==3.9.0 requests==2.32.3
-      - name: Test two archive layouts across a full year
+      - name: Run bounded isolated batch
         env:
           GITHUB_TOKEN: ${{ github.token }}
-        run: python scripts/gru_archive_batch.py --start 2013-01-01 --end 2013-12-31 --stations 466881 12J990
+          BATCH_START: ${{ inputs.start }}
+          BATCH_END: ${{ inputs.end }}
+          BATCH_STATIONS: ${{ inputs.stations }}
+        run: |
+          read -r -a stations <<< "$BATCH_STATIONS"
+          python scripts/gru_archive_batch.py --start "$BATCH_START" --end "$BATCH_END" --stations "${stations[@]}"
       - uses: actions/upload-artifact@v4
         with:
           name: gru-archive-batch-trial
