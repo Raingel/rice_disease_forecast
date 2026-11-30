@@ -34,4 +34,11 @@ def merge_gru(existing, incoming):
         current[VALUE] = np.nan
     current.loc[shared, VALUE] = replacement.loc[shared, VALUE]
     new = replacement.loc[~replacement.index.isin(current.index)]
+    if '站名' in new and new['站名'].astype(str).str.lower().eq('trial').any():
+        raise ValueError('Station names must be resolved before publishing')
+    status = VALUE + '_history_status'
+    if status in current:
+        current.loc[shared, status] = 'ok'
+        new = new.copy()
+        new[status] = 'ok'
     return pd.concat([current, new], sort=False).reset_index()

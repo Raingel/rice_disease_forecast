@@ -42,15 +42,21 @@ def plan_hash(plan):
     return digest(json.dumps(plan, sort_keys=True, separators=(',', ':')).encode())
 
 
-def choose_batch(plan, asset_names):
+def choose_batch(plan, assets):
     key = plan_hash(plan)[:20]
     stations = sorted(plan['weather'])
     for offset in range(0, len(stations), plan['group_size']):
         index = offset // plan['group_size']
         prefix = f'gru-{key}-{index:03d}-'
-        matches = [name for name in asset_names if name.startswith(prefix) and name.endswith('.tar.gz')]
+        matches = [asset for asset in assets if asset['name'].startswith(prefix) and asset['name'].endswith('.tar.gz')]
         if len(matches) > 1:
             raise ValueError('Multiple checkpoints for batch ' + str(index))
+        if matches:
+            asset = matches[0]
+            expected = asset['name'][len(prefix):-len('.tar.gz')]
+            if (len(expected) != 64 or asset.get('state') != 'uploaded'
+                    or asset.get('digest') != 'sha256:' + expected):
+                raise ValueError('Unverified checkpoint for batch ' + str(index))
         if not matches:
             return index, stations[offset:offset + plan['group_size']]
     return None, []
@@ -82,7 +88,7 @@ def main():
         page += 1
     progress = json.loads(fetch(RAW + 'progress.json'))
     plan = build_plan(progress); key = plan_hash(plan)
-    index, stations = choose_batch(plan, [a['name'] for a in assets])
+    index, stations = choose_batch(plan, assets)
     if index is None:
         print('All staging batches already exist for plan', key)
         return

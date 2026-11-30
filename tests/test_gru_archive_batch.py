@@ -53,12 +53,14 @@ def test_weather_validation_detects_missing_hour(monkeypatch):
 
 def test_merge_preserves_other_models_and_unmentioned_stations():
     old = pd.DataFrame({'站號': ['A', 'B'], '日期': ['2013-01-01'] * 2,
-                        'BlastGRU-TW': [1., 2.], 'other': [8., 9.], 'lat': [24., 25.]})
+                        'BlastGRU-TW': [1., 2.], 'other': [8., 9.], 'lat': [24., 25.],
+                        'BlastGRU-TW_history_status': ['missing', 'ok']})
     new = pd.DataFrame({'站號': ['A', 'C'], '日期': ['2013-01-01'] * 2,
                         'BlastGRU-TW': [3., 4.], 'lat': [24., 26.]})
     merged = merge_gru(old, new).set_index('站號')
     assert merged.loc['A', 'BlastGRU-TW'] == 3.
     assert merged.loc['A', 'other'] == 8.
+    assert merged.loc['A', 'BlastGRU-TW_history_status'] == 'ok'
     assert merged.loc['B', 'BlastGRU-TW'] == 2.
     assert merged.loc['B', 'other'] == 9.
     assert merged.loc['C', 'BlastGRU-TW'] == 4.
@@ -71,7 +73,11 @@ def test_checkpoint_selects_first_missing_batch():
     plan = {'weather': {'C': {}, 'A': {}, 'B': {}}, 'group_size': 2}
     assert choose_batch(plan, []) == (0, ['A', 'B'])
     prefix = 'gru-' + plan_hash(plan)[:20]
-    assert choose_batch(plan, [prefix + '-000-abcd.tar.gz']) == (1, ['C'])
-    assert choose_batch(plan, [prefix + '-000-abcd.tar.gz', prefix + '-001-efgh.tar.gz']) == (None, [])
+    def asset(index, digit):
+        checksum = digit * 64
+        return {'name': prefix + f'-{index:03d}-' + checksum + '.tar.gz',
+                'digest': 'sha256:' + checksum, 'state': 'uploaded'}
+    assert choose_batch(plan, [asset(0, 'a')]) == (1, ['C'])
+    assert choose_batch(plan, [asset(0, 'a'), asset(1, 'b')]) == (None, [])
     with pytest.raises(ValueError, match='Multiple checkpoints'):
-        choose_batch(plan, [prefix + '-000-abcd.tar.gz', prefix + '-000-efgh.tar.gz'])
+        choose_batch(plan, [asset(0, 'a'), asset(0, 'b')])
