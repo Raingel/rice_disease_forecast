@@ -1,0 +1,32 @@
+name: GRU archive batch trial
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  batch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts/gru_archive_trial.py
+            scripts/gru_archive_batch.py
+            models/230127_GRU/predictor.py
+            models/230127_GRU/230126.h5
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+      - name: Install model dependencies
+        run: pip install pandas==2.2.2 numpy==1.26.4 tensorflow==2.15.1 tensorflow-addons==0.23.0 matplotlib==3.9.0 requests==2.32.3
+      - name: Test two archive layouts across a full year
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python scripts/gru_archive_batch.py --start 2013-01-01 --end 2013-12-31 --stations 466881 12J990
+      - uses: actions/upload-artifact@v4
+        with:
+          name: gru-archive-batch-trial
+          path: output/gru_archive_batch/
+          if-no-files-found: error
