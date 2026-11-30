@@ -13,6 +13,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import gru_archive_batch as batch
 from gru_history_merge import merge_gru
 from gru_backfill_checkpoint import choose_batch, plan_hash
+from gru_collect_staged import collect
 
 
 def test_prediction_boundaries():
@@ -81,3 +82,25 @@ def test_checkpoint_selects_first_missing_batch():
     assert choose_batch(plan, [asset(0, 'a'), asset(1, 'b')]) == (None, [])
     with pytest.raises(ValueError, match='Multiple checkpoints'):
         choose_batch(plan, [asset(0, 'a'), asset(0, 'b')])
+
+
+def test_collection_rejects_incomplete_and_verifies_full_checkpoint():
+    plan = {'weather': {'A': {}}, 'group_size': 10}
+    with pytest.raises(ValueError, match='Incomplete staging'):
+        collect(plan, [], lambda asset: b'', 2013)
+    key = plan_hash(plan)
+    dates = pd.date_range('2013-01-01', '2026-10-22', freq='D')
+    data = gzip.compress(pd.DataFrame({'站號': ['A'] * len(dates), '日期': dates,
+                                       'BlastGRU-TW': [0.5] * len(dates)}).to_csv(index=False).encode())
+    audit = json.dumps({'stations': ['A'], 'results_sha256': hashlib.sha256(data).hexdigest()}).encode()
+    metadata = json.dumps({'plan_sha256': key, 'batch': 0, 'stations': ['A']}).encode()
+    target = io.BytesIO()
+    with tarfile.open(fileobj=target, mode='w:gz') as tar:
+        for name, content in [('results.csv.gz', data), ('audit.json', audit), ('plan.json', metadata)]:
+            item = tarfile.TarInfo(name); item.size = len(content)
+            tar.addfile(item, io.BytesIO(content))
+    raw = target.getvalue(); checksum = hashlib.sha256(raw).hexdigest()
+    asset = {'name': f'gru-{key[:20]}-000-{checksum}.tar.gz',
+             'digest': 'sha256:' + checksum, 'state': 'uploaded'}
+    frame, actual = collect(plan, [asset], lambda _: raw, 2013)
+    assert actual == key and len(frame) == 365
