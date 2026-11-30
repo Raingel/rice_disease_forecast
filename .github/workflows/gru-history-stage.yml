@@ -1,0 +1,35 @@
+name: GRU history staged backfill
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: gru-history-stage-v1
+  cancel-in-progress: false
+jobs:
+  stage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts/gru_archive_trial.py
+            scripts/gru_archive_batch.py
+            scripts/gru_backfill_checkpoint.py
+            scripts/gru_history_merge.py
+            tests/test_gru_archive_batch.py
+            models/230127_GRU/predictor.py
+            models/230127_GRU/230126.h5
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+      - name: Install dependencies
+        run: pip install pandas==2.2.2 numpy==1.26.4 tensorflow==2.15.1 tensorflow-addons==0.23.0 matplotlib==3.9.0 requests==2.32.3 pytest
+      - name: Test checks and merge logic
+        run: python -m pytest tests/test_gru_archive_batch.py -q
+      - name: Process one resumable batch
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python scripts/gru_backfill_checkpoint.py

@@ -12,6 +12,7 @@ import pytest
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import gru_archive_batch as batch
 from gru_history_merge import merge_gru
+from gru_backfill_checkpoint import choose_batch, plan_hash
 
 
 def test_prediction_boundaries():
@@ -64,3 +65,13 @@ def test_merge_preserves_other_models_and_unmentioned_stations():
     new.loc[0, 'lat'] = 23.
     with pytest.raises(ValueError, match='coordinates'):
         merge_gru(old, new)
+
+
+def test_checkpoint_selects_first_missing_batch():
+    plan = {'weather': {'C': {}, 'A': {}, 'B': {}}, 'group_size': 2}
+    assert choose_batch(plan, []) == (0, ['A', 'B'])
+    prefix = 'gru-' + plan_hash(plan)[:20]
+    assert choose_batch(plan, [prefix + '-000-abcd.tar.gz']) == (1, ['C'])
+    assert choose_batch(plan, [prefix + '-000-abcd.tar.gz', prefix + '-001-efgh.tar.gz']) == (None, [])
+    with pytest.raises(ValueError, match='Multiple checkpoints'):
+        choose_batch(plan, [prefix + '-000-abcd.tar.gz', prefix + '-000-efgh.tar.gz'])
