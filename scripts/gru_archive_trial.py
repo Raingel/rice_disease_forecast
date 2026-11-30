@@ -1,5 +1,6 @@
 """Run the unmodified GRU predictor on a verified, isolated cross-year sample."""
 import hashlib
+import base64
 import io
 import json
 import os
@@ -58,10 +59,17 @@ def run():
     if digest(old) != station['csv_sha256']:
         raise ValueError('December station checksum mismatch')
     indexed = progress['stations'][SID]
-    archive = fetch(API + '/releases/assets/' + str(indexed['archive_asset']['id']), binary=True)
-    if digest(archive) != indexed['archive_asset']['sha256']:
-        raise ValueError('Station archive checksum mismatch')
-    current = member(archive, '2013.csv.gz')
+    asset = indexed.get('archive_asset')
+    if asset:
+        archive = fetch(API + '/releases/assets/' + str(asset['id']), binary=True)
+        if digest(archive) != asset['sha256']:
+            raise ValueError('Station archive checksum mismatch')
+        current = member(archive, '2013.csv.gz')
+    else:
+        blob = json.loads(fetch(API + '/git/blobs/' + indexed['years']['2013']['csv_blob']))
+        if blob['encoding'] != 'base64':
+            raise ValueError('Unexpected station Git blob encoding')
+        current = base64.b64decode(blob['content'])
     if digest(current) != indexed['years']['2013']['output_sha256']:
         raise ValueError('2013 station checksum mismatch')
     df = pd.concat([pd.read_csv(io.BytesIO(x), compression='gzip') for x in (old, current)], ignore_index=True)
@@ -97,7 +105,8 @@ def run():
               'weather_start': str(first), 'weather_end': str(last), 'hours': len(df),
               'station_coordinates': [station['lat'], station['lon']],
               'extension_asset_sha256': ext['asset']['sha256'],
-              'station_archive_sha256': indexed['archive_asset']['sha256'],
+              'station_archive_sha256': asset['sha256'] if asset else None,
+              'station_2013_sha256': indexed['years']['2013']['output_sha256'],
               'daily_files': len(files)}
     (output / 'audit.json').write_text(json.dumps(report, indent=2) + '\n', encoding='utf-8')
     print(json.dumps(report, indent=2))
