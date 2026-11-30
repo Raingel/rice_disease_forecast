@@ -1,8 +1,11 @@
 name: GRU history staged backfill
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '*/10 * * * *'
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: gru-history-stage-v1
   cancel-in-progress: false
@@ -30,6 +33,12 @@ jobs:
       - name: Test checks and merge logic
         run: python -m pytest tests/test_gru_archive_batch.py -q
       - name: Process one resumable batch
+        id: checkpoint
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: python scripts/gru_backfill_checkpoint.py
+      - name: Stop schedule after completion or failure
+        if: failure() || steps.checkpoint.outputs.complete == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method PUT "repos/${{ github.repository }}/actions/workflows/gru-history-stage.yml/disable"

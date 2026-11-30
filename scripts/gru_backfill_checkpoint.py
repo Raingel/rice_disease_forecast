@@ -13,7 +13,7 @@ import requests
 from gru_archive_trial import API, RAW, ROOT, digest, fetch
 from gru_archive_batch import run
 
-TAG = 'gru-tw-history-staging-v1'
+TAG = 'gru-tw-history-staging-v2'
 START = '2013-01-01'
 END = '2026-10-22'
 GROUP_SIZE = 10
@@ -88,9 +88,26 @@ def main():
         page += 1
     progress = json.loads(fetch(RAW + 'progress.json'))
     plan = build_plan(progress); key = plan_hash(plan)
+    plan_assets = [a for a in assets if a['name'].startswith('plan-') and a['name'].endswith('.json')]
+    expected_plan_name = 'plan-' + key + '.json'
+    if plan_assets and (len(plan_assets) != 1 or plan_assets[0]['name'] != expected_plan_name
+                        or plan_assets[0].get('digest') != 'sha256:' + key):
+        raise ValueError('Existing staging release was initialized with a different or invalid plan')
+    if not plan_assets:
+        plan_bytes = json.dumps(plan, sort_keys=True, separators=(',', ':')).encode()
+        response = session.post(f'https://uploads.github.com/repos/Raingel/rice_disease_forecast/releases/{release["id"]}/assets',
+            params={'name': expected_plan_name}, data=plan_bytes,
+            headers={'Content-Type': 'application/json'}, timeout=(60, 180))
+        response.raise_for_status()
+        plan_asset = response.json()
+        if plan_asset.get('digest') != 'sha256:' + key:
+            raise ValueError('Uploaded plan digest mismatch')
     index, stations = choose_batch(plan, assets)
     if index is None:
         print('All staging batches already exist for plan', key)
+        if os.getenv('GITHUB_OUTPUT'):
+            with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as stream:
+                stream.write('complete=true\n')
         return
     print('Running batch', index, 'stations', len(stations), 'plan', key, flush=True)
     with tempfile.TemporaryDirectory(prefix='gru-checkpoint-') as folder:
