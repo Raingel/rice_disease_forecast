@@ -1,0 +1,25 @@
+{
+  "year": 2015,
+  "plan_sha256": "ea1a6997b4bca1205e253c65e6342b1ada577f1a4729f193dcf9152764491577",
+  "prepared_sha256": "75fea0bdfdb61e3ba9a750b511f31ef2d9c7325b84d940b865fd9f9cf81840d0",
+  "station_reference_sha256": "73abeb6566266c68c657536393dceaa1b4c51880982a8c390b8ec4ff528c88a0",
+  "station_reference_resolved_sha256": "c0b8534509b9946b489ee87258fbd9e85ebd82dce6ee6b0ffea8125c18538995",
+  "station_count": 892,
+  "range_start": "2015-01-01",
+  "range_end": "2015-12-31",
+  "station_coordinate_fallbacks": [
+    {
+      "station_id": "CAC040",
+      "reason": "absent from latest station list; frozen archive snapshot retained",
+      "lat": 24.699317,
+      "lon": 121.427133,
+      "name": "拉拉山"
+    }
+  ],
+  "other_models": "existing annual values and shared coordinates preserved",
+  "input_coordinate_columns": [
+    "BlastGRU-TW_input_lat",
+    "BlastGRU-TW_input_lon"
+  ],
+  "new_annual_files": "when no annual table existed, only GRU data is present"
+}
