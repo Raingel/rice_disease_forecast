@@ -1,0 +1,30 @@
+{
+  "year": 2018,
+  "plan_sha256": "5bfaf33c6571ef8e1070a923740391d739d7149ef99c718a2bf6733f83774d57",
+  "prepared_sha256": "a354c186cefaf1cd98b18b0666f1e2d198c61fcdfe25c251e0ef13cb94afebda",
+  "station_list_sha256": "73abeb6566266c68c657536393dceaa1b4c51880982a8c390b8ec4ff528c88a0",
+  "station_resolved_sha256": "c0b8534509b9946b489ee87258fbd9e85ebd82dce6ee6b0ffea8125c18538995",
+  "models": [
+    "BlastTF",
+    "BlastLSTLS",
+    "BLBTSLS",
+    "BlastGAT"
+  ],
+  "station_count": 892,
+  "range_start": "2018-01-01",
+  "range_end": "2018-12-31",
+  "station_coordinate_fallbacks": [
+    {
+      "station_id": "CAC040",
+      "reason": "absent from latest list; frozen archive retained",
+      "lat": 24.699317,
+      "lon": 121.427133,
+      "name": "拉拉山"
+    }
+  ],
+  "preservation": "existing GRU, other models and shared coordinates retained",
+  "model_input_coordinates": [
+    "weather_archive_input_lat",
+    "weather_archive_input_lon"
+  ]
+}
