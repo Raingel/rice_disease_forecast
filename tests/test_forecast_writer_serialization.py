@@ -89,7 +89,16 @@ class WorkflowWriterSafetyTests(unittest.TestCase):
                 self.assertLess(sync, compute)
                 self.assertLess(compute, publish)
                 self.assertEqual(steps[checkout]["with"]["fetch-depth"], "0")
+                config = steps[checkout]["with"]
+                self.assertEqual(config["filter"], "blob:none")
+                self.assertEqual(config["sparse-checkout-cone-mode"], "false")
+                patterns = config["sparse-checkout"].splitlines()
+                self.assertEqual(patterns, ["/*", "!/ERA5_archive/", "!/debug.log"]
+                                 + (["!/ERA5/"] if path == BLASTAM else []))
+                self.assertTrue(steps[compute]["env"]["LOG_FILE"].startswith("${{ runner.temp }}/"))
                 script = steps[publish]["run"]
+                self.assertIn("git diff --cached --quiet", script)
+                self.assertNotIn("git status --porcelain", script)
                 self.assertIn("git push origin HEAD:refs/heads/main", script)
                 self.assertNotIn("git push --force", script)
                 self.assertNotIn("git push -f", script)
@@ -123,8 +132,8 @@ class WorkflowWriterSafetyTests(unittest.TestCase):
             next(s["run"] for s in daily
                  if s.get("name") == "Commit and push updated outputs"),
         )
-        self.assertIn(
-            "ERA5_archive",
+        self.assertNotIn(
+            " ERA5",
             next(s["run"] for s in blastam
                  if s.get("name") == "Commit and push updated outputs"),
         )
