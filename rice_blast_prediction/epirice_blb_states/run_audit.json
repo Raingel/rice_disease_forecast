@@ -2,10 +2,10 @@
   "model_version": "EPIRICE_BLB_source2023_guide_v1",
   "primary_value_field": "rateinf_new_infections",
   "output_schema_version": "EPIRICE_BLB_daily_v3",
-  "as_of": "2026-12-20",
-  "generated_at": "2026-12-20T03:53:55.457133+08:00",
-  "start_date": "2026-11-20",
-  "end_date": "2027-01-04",
+  "as_of": "2026-12-21",
+  "generated_at": "2026-12-21T04:08:34.715524+08:00",
+  "start_date": "2026-11-21",
+  "end_date": "2027-01-05",
   "source_urls": {
     "calendar": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQPErPqAhitT7baUVl62ZW_jCA8SSuDzuB_CuQn3ddet_udFDtZdVoMacJqH_kx0ksgKjMlC2TpNulr/pub?gid=1654827671&single=true&output=csv",
     "stations": "https://raw.githubusercontent.com/Raingel/weather_station_list/refs/heads/main/data/weather_sta_list.csv"
@@ -912,10 +912,10 @@
   "calendar_rice_counties": 16,
   "calendar_seasons": 31,
   "daily_rows": 40986,
-  "model_rows": 1008,
+  "model_rows": 825,
   "output_status_counts": {
-    "non_crop_period": 39150,
-    "ok": 1008,
+    "non_crop_period": 39333,
+    "ok": 825,
     "missing_crop_calendar": 828
   },
   "station_scenarios": [
@@ -956,17 +956,15 @@
     },
     {
       "station_id": "466990",
-      "scenario_id": "466990_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "467050",
       "scenario_id": "467050_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "467080",
@@ -985,10 +983,8 @@
     },
     {
       "station_id": "467280",
-      "scenario_id": "467280_2026_2",
-      "status": "ok",
-      "state_rows": 93,
-      "daily_rows": 1
+      "county": "苗栗縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "467290",
@@ -1050,7 +1046,7 @@
       "scenario_id": "467571_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "467590",
@@ -1357,350 +1353,310 @@
       "scenario_id": "C0C460_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C0C490",
       "scenario_id": "C0C490_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C0C620",
       "scenario_id": "C0C620_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C0C630",
       "scenario_id": "C0C630_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C0C650",
       "scenario_id": "C0C650_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C0C660",
       "scenario_id": "C0C660_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C0C670",
       "scenario_id": "C0C670_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C0C680",
       "scenario_id": "C0C680_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C0C700",
       "scenario_id": "C0C700_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C0C710",
       "scenario_id": "C0C710_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C0C720",
       "scenario_id": "C0C720_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C0C730",
       "scenario_id": "C0C730_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C0C740",
       "scenario_id": "C0C740_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C0C750",
       "scenario_id": "C0C750_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C0C790",
       "scenario_id": "C0C790_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C0C800",
       "scenario_id": "C0C800_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C0D360",
       "scenario_id": "C0D360_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C0D540",
       "scenario_id": "C0D540_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C0D550",
       "scenario_id": "C0D550_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C0D560",
       "scenario_id": "C0D560_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C0D580",
       "scenario_id": "C0D580_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C0D590",
       "scenario_id": "C0D590_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C0D650",
       "scenario_id": "C0D650_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C0D660",
       "scenario_id": "C0D660_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C0D670",
       "scenario_id": "C0D670_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C0D680",
       "scenario_id": "C0D680_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C0D690",
       "scenario_id": "C0D690_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C0D700",
       "scenario_id": "C0D700_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C0D750",
       "scenario_id": "C0D750_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C0D760",
       "scenario_id": "C0D760_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C0E550",
-      "scenario_id": "C0E550_2026_2",
-      "status": "ok",
-      "state_rows": 93,
-      "daily_rows": 1
+      "county": "苗栗縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0E570",
-      "scenario_id": "C0E570_2026_2",
-      "status": "ok",
-      "state_rows": 93,
-      "daily_rows": 1
+      "county": "苗栗縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0E590",
-      "scenario_id": "C0E590_2026_2",
-      "status": "ok",
-      "state_rows": 93,
-      "daily_rows": 1
+      "county": "苗栗縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0E610",
-      "scenario_id": "C0E610_2026_2",
-      "status": "ok",
-      "state_rows": 93,
-      "daily_rows": 1
+      "county": "苗栗縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0E730",
-      "scenario_id": "C0E730_2026_2",
-      "status": "ok",
-      "state_rows": 93,
-      "daily_rows": 1
+      "county": "苗栗縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0E740",
-      "scenario_id": "C0E740_2026_2",
-      "status": "ok",
-      "state_rows": 93,
-      "daily_rows": 1
+      "county": "苗栗縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0E750",
-      "scenario_id": "C0E750_2026_2",
-      "status": "ok",
-      "state_rows": 93,
-      "daily_rows": 1
+      "county": "苗栗縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0E780",
-      "scenario_id": "C0E780_2026_2",
-      "status": "ok",
-      "state_rows": 93,
-      "daily_rows": 1
+      "county": "苗栗縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0E791",
-      "scenario_id": "C0E791_2026_2",
-      "status": "ok",
-      "state_rows": 93,
-      "daily_rows": 1
+      "county": "苗栗縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0E810",
-      "scenario_id": "C0E810_2026_2",
-      "status": "ok",
-      "state_rows": 93,
-      "daily_rows": 1
+      "county": "苗栗縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0E820",
-      "scenario_id": "C0E820_2026_2",
-      "status": "ok",
-      "state_rows": 93,
-      "daily_rows": 1
+      "county": "苗栗縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0E830",
-      "scenario_id": "C0E830_2026_2",
-      "status": "ok",
-      "state_rows": 93,
-      "daily_rows": 1
+      "county": "苗栗縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0E850",
-      "scenario_id": "C0E850_2026_2",
-      "status": "ok",
-      "state_rows": 93,
-      "daily_rows": 1
+      "county": "苗栗縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0E870",
-      "scenario_id": "C0E870_2026_2",
-      "status": "ok",
-      "state_rows": 93,
-      "daily_rows": 1
+      "county": "苗栗縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0E910",
-      "scenario_id": "C0E910_2026_2",
-      "status": "ok",
-      "state_rows": 93,
-      "daily_rows": 1
+      "county": "苗栗縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0E920",
-      "scenario_id": "C0E920_2026_2",
-      "status": "ok",
-      "state_rows": 93,
-      "daily_rows": 1
+      "county": "苗栗縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0E930",
-      "scenario_id": "C0E930_2026_2",
-      "status": "ok",
-      "state_rows": 93,
-      "daily_rows": 1
+      "county": "苗栗縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0E940",
-      "scenario_id": "C0E940_2026_2",
-      "status": "ok",
-      "state_rows": 93,
-      "daily_rows": 1
+      "county": "苗栗縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0E950",
-      "scenario_id": "C0E950_2026_2",
-      "status": "ok",
-      "state_rows": 93,
-      "daily_rows": 1
+      "county": "苗栗縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0E960",
-      "scenario_id": "C0E960_2026_2",
-      "status": "ok",
-      "state_rows": 93,
-      "daily_rows": 1
+      "county": "苗栗縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0F0A0",
@@ -2914,206 +2870,148 @@
     },
     {
       "station_id": "C0T790",
-      "scenario_id": "C0T790_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0T820",
-      "scenario_id": "C0T820_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0T870",
-      "scenario_id": "C0T870_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0T900",
-      "scenario_id": "C0T900_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0T960",
-      "scenario_id": "C0T960_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0T9A0",
-      "scenario_id": "C0T9A0_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0T9B0",
-      "scenario_id": "C0T9B0_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0T9D0",
-      "scenario_id": "C0T9D0_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0T9E0",
-      "scenario_id": "C0T9E0_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0T9F0",
-      "scenario_id": "C0T9F0_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0T9G0",
-      "scenario_id": "C0T9G0_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0T9H0",
-      "scenario_id": "C0T9H0_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0T9I0",
-      "scenario_id": "C0T9I0_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0T9M0",
-      "scenario_id": "C0T9M0_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0T9N0",
-      "scenario_id": "C0T9N0_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0TA10",
-      "scenario_id": "C0TA10_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0TA20",
-      "scenario_id": "C0TA20_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0TA30",
-      "scenario_id": "C0TA30_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0TA40",
-      "scenario_id": "C0TA40_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0TA50",
-      "scenario_id": "C0TA50_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0TA80",
-      "scenario_id": "C0TA80_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0TB40",
-      "scenario_id": "C0TB40_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0TC00",
-      "scenario_id": "C0TC00_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0TC10",
-      "scenario_id": "C0TC10_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0TC20",
-      "scenario_id": "C0TC20_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0TC30",
-      "scenario_id": "C0TC30_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0TC40",
-      "scenario_id": "C0TC40_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0TC50",
-      "scenario_id": "C0TC50_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0TC60",
-      "scenario_id": "C0TC60_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0U520",
@@ -3687,164 +3585,118 @@
     },
     {
       "station_id": "C0Z020",
-      "scenario_id": "C0Z020_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0Z050",
-      "scenario_id": "C0Z050_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0Z061",
-      "scenario_id": "C0Z061_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0Z070",
-      "scenario_id": "C0Z070_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0Z080",
-      "scenario_id": "C0Z080_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0Z100",
-      "scenario_id": "C0Z100_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0Z150",
-      "scenario_id": "C0Z150_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0Z160",
-      "scenario_id": "C0Z160_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0Z170",
-      "scenario_id": "C0Z170_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0Z180",
-      "scenario_id": "C0Z180_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0Z190",
-      "scenario_id": "C0Z190_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0Z200",
-      "scenario_id": "C0Z200_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0Z210",
-      "scenario_id": "C0Z210_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0Z220",
-      "scenario_id": "C0Z220_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0Z230",
-      "scenario_id": "C0Z230_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0Z250",
-      "scenario_id": "C0Z250_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0Z270",
-      "scenario_id": "C0Z270_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0Z280",
-      "scenario_id": "C0Z280_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0Z290",
-      "scenario_id": "C0Z290_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0Z300",
-      "scenario_id": "C0Z300_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0Z310",
-      "scenario_id": "C0Z310_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0Z320",
-      "scenario_id": "C0Z320_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0Z330",
-      "scenario_id": "C0Z330_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1A630",
@@ -3886,147 +3738,119 @@
       "scenario_id": "C1C510_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C1D380",
       "scenario_id": "C1D380_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C1D400",
       "scenario_id": "C1D400_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C1D410",
       "scenario_id": "C1D410_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C1D420",
       "scenario_id": "C1D420_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C1D630",
       "scenario_id": "C1D630_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C1D640",
       "scenario_id": "C1D640_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C1E451",
-      "scenario_id": "C1E451_2026_2",
-      "status": "ok",
-      "state_rows": 93,
-      "daily_rows": 1
+      "county": "苗栗縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1E461",
-      "scenario_id": "C1E461_2026_2",
-      "status": "ok",
-      "state_rows": 93,
-      "daily_rows": 1
+      "county": "苗栗縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1E480",
-      "scenario_id": "C1E480_2026_2",
-      "status": "ok",
-      "state_rows": 93,
-      "daily_rows": 1
+      "county": "苗栗縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1E511",
-      "scenario_id": "C1E511_2026_2",
-      "status": "ok",
-      "state_rows": 93,
-      "daily_rows": 1
+      "county": "苗栗縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1E601",
-      "scenario_id": "C1E601_2026_2",
-      "status": "ok",
-      "state_rows": 93,
-      "daily_rows": 1
+      "county": "苗栗縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1E670",
-      "scenario_id": "C1E670_2026_2",
-      "status": "ok",
-      "state_rows": 93,
-      "daily_rows": 1
+      "county": "苗栗縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1E681",
-      "scenario_id": "C1E681_2026_2",
-      "status": "ok",
-      "state_rows": 93,
-      "daily_rows": 1
+      "county": "苗栗縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1E691",
-      "scenario_id": "C1E691_2026_2",
-      "status": "ok",
-      "state_rows": 93,
-      "daily_rows": 1
+      "county": "苗栗縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1E701",
-      "scenario_id": "C1E701_2026_2",
-      "status": "ok",
-      "state_rows": 93,
-      "daily_rows": 1
+      "county": "苗栗縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1E711",
-      "scenario_id": "C1E711_2026_2",
-      "status": "ok",
-      "state_rows": 93,
-      "daily_rows": 1
+      "county": "苗栗縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1E721",
-      "scenario_id": "C1E721_2026_2",
-      "status": "ok",
-      "state_rows": 93,
-      "daily_rows": 1
+      "county": "苗栗縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1E770",
-      "scenario_id": "C1E770_2026_2",
-      "status": "ok",
-      "state_rows": 93,
-      "daily_rows": 1
+      "county": "苗栗縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1E890",
-      "scenario_id": "C1E890_2026_2",
-      "status": "ok",
-      "state_rows": 93,
-      "daily_rows": 1
+      "county": "苗栗縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1E900",
-      "scenario_id": "C1E900_2026_2",
-      "status": "ok",
-      "state_rows": 93,
-      "daily_rows": 1
+      "county": "苗栗縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1F871",
@@ -4360,10 +4184,8 @@
     },
     {
       "station_id": "C1S850",
-      "scenario_id": "C1S850_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1S860",
@@ -4392,73 +4214,53 @@
     },
     {
       "station_id": "C1T800",
-      "scenario_id": "C1T800_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1T810",
-      "scenario_id": "C1T810_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1T830",
-      "scenario_id": "C1T830_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1T920",
-      "scenario_id": "C1T920_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1T940",
-      "scenario_id": "C1T940_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1T950",
-      "scenario_id": "C1T950_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1T970",
-      "scenario_id": "C1T970_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1T980",
-      "scenario_id": "C1T980_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1T990",
-      "scenario_id": "C1T990_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1TA00",
-      "scenario_id": "C1TA00_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1U501",
@@ -4567,52 +4369,38 @@
     },
     {
       "station_id": "C1Z030",
-      "scenario_id": "C1Z030_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1Z040",
-      "scenario_id": "C1Z040_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1Z110",
-      "scenario_id": "C1Z110_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1Z120",
-      "scenario_id": "C1Z120_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1Z130",
-      "scenario_id": "C1Z130_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1Z140",
-      "scenario_id": "C1Z140_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1Z240",
-      "scenario_id": "C1Z240_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "CAW010",
@@ -4649,21 +4437,21 @@
       "scenario_id": "72C440_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "72D080",
       "scenario_id": "72D080_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "72D680",
       "scenario_id": "72D680_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "72G600",
@@ -4717,10 +4505,8 @@
     },
     {
       "station_id": "72T250",
-      "scenario_id": "72T250_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "72U480",
@@ -4742,7 +4528,7 @@
       "scenario_id": "82C160_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "82H320",
@@ -4764,7 +4550,7 @@
       "scenario_id": "A2C560_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "A2K360",
@@ -4788,10 +4574,8 @@
     },
     {
       "station_id": "B2E890",
-      "scenario_id": "B2E890_2026_2",
-      "status": "ok",
-      "state_rows": 93,
-      "daily_rows": 1
+      "county": "苗栗縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "B2N890",
@@ -4858,140 +4642,122 @@
       "scenario_id": "C2C410_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C2C480",
       "scenario_id": "C2C480_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C2C590",
       "scenario_id": "C2C590_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C2C810",
       "scenario_id": "C2C810_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C2C830",
       "scenario_id": "C2C830_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C2D430",
       "scenario_id": "C2D430_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C2D480",
       "scenario_id": "C2D480_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C2D720",
       "scenario_id": "C2D720_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C2D730",
       "scenario_id": "C2D730_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C2D770",
       "scenario_id": "C2D770_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C2D790",
       "scenario_id": "C2D790_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C2E420",
-      "scenario_id": "C2E420_2026_2",
-      "status": "ok",
-      "state_rows": 93,
-      "daily_rows": 1
+      "county": "苗栗縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C2E430",
-      "scenario_id": "C2E430_2026_2",
-      "status": "ok",
-      "state_rows": 93,
-      "daily_rows": 1
+      "county": "苗栗縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C2E520",
-      "scenario_id": "C2E520_2026_2",
-      "status": "ok",
-      "state_rows": 93,
-      "daily_rows": 1
+      "county": "苗栗縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C2E540",
-      "scenario_id": "C2E540_2026_2",
-      "status": "ok",
-      "state_rows": 93,
-      "daily_rows": 1
+      "county": "苗栗縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C2E880",
-      "scenario_id": "C2E880_2026_2",
-      "status": "ok",
-      "state_rows": 93,
-      "daily_rows": 1
+      "county": "苗栗縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C2E970",
-      "scenario_id": "C2E970_2026_2",
-      "status": "ok",
-      "state_rows": 93,
-      "daily_rows": 1
+      "county": "苗栗縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C2E980",
-      "scenario_id": "C2E980_2026_2",
-      "status": "ok",
-      "state_rows": 93,
-      "daily_rows": 1
+      "county": "苗栗縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C2E990",
-      "scenario_id": "C2E990_2026_2",
-      "status": "ok",
-      "state_rows": 93,
-      "daily_rows": 1
+      "county": "苗栗縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C2EA10",
-      "scenario_id": "C2EA10_2026_2",
-      "status": "ok",
-      "state_rows": 93,
-      "daily_rows": 1
+      "county": "苗栗縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C2F000",
@@ -5485,66 +5251,48 @@
     },
     {
       "station_id": "C2TA60",
-      "scenario_id": "C2TA60_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C2TA70",
-      "scenario_id": "C2TA70_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C2TA90",
-      "scenario_id": "C2TA90_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C2TB30",
-      "scenario_id": "C2TB30_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C2TB50",
-      "scenario_id": "C2TB50_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C2TB60",
-      "scenario_id": "C2TB60_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C2TB70",
-      "scenario_id": "C2TB70_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C2TB80",
-      "scenario_id": "C2TB80_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C2TB90",
-      "scenario_id": "C2TB90_2026_2",
-      "status": "ok",
-      "state_rows": 114,
-      "daily_rows": 1
+      "county": "花蓮縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C2UC10",
@@ -5698,17 +5446,13 @@
     },
     {
       "station_id": "K2E360",
-      "scenario_id": "K2E360_2026_2",
-      "status": "ok",
-      "state_rows": 93,
-      "daily_rows": 1
+      "county": "苗栗縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "K2E710",
-      "scenario_id": "K2E710_2026_2",
-      "status": "ok",
-      "state_rows": 93,
-      "daily_rows": 1
+      "county": "苗栗縣",
+      "status": "outside_crop_period"
     },
     {
       "station_id": "K2F750",

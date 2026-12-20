@@ -5,935 +5,295 @@
   "site_unit": "45 mm2 leaf area per site within a 1 m2 crop stand",
   "primary_value_field": "rateinf_new_infections",
   "output_schema_version": "EPIRICE_LB_daily_v1",
-  "as_of": "2026-12-20",
-  "generated_at": "2026-12-20T03:54:03.874652+08:00",
+  "as_of": "2026-12-21",
+  "generated_at": "2026-12-21T04:08:39.857061+08:00",
   "runtime": {
     "python": "3.10.22",
     "numpy": "1.26.4",
     "pandas": "2.2.2",
     "local_date_timezone": "Asia/Taipei"
   },
-  "start_date": "2026-11-20",
-  "end_date": "2027-01-04",
+  "start_date": "2026-11-21",
+  "end_date": "2027-01-05",
   "source_urls": {
     "calendar": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQPErPqAhitT7baUVl62ZW_jCA8SSuDzuB_CuQn3ddet_udFDtZdVoMacJqH_kx0ksgKjMlC2TpNulr/pub?gid=1654827671&single=true&output=csv",
     "stations": "https://raw.githubusercontent.com/Raingel/weather_station_list/refs/heads/main/data/weather_sta_list.csv"
   },
   "weather_inputs": {
-    "466990": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/466990_花蓮_23.975128_121.613275.csv",
-      "sha256": "6d808dfdba5aa2f22478cf420ad74477956884963efd8b7894990c9abdafeab0",
-      "daily_sha256": "91cee9d061c6b2c0f256374dd7e689e550a78dce37a57c07bd4f142ab030a598"
-    },
     "467050": {
       "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/467050_新屋_25.006725_121.047492.csv",
-      "sha256": "7bde9cc0cf2e8f69e332a0468ca87c026dce5ed2a1bf35fb2ea6f41c8aabc12e",
-      "daily_sha256": "3e8a2a9decbef037be81c71d0a34582aa8dcd6a8526d4f60b702ff78e236de85"
-    },
-    "467280": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/467280_後龍_24.648563_120.831834.csv",
-      "sha256": "d7be1c4a78cd41690ce0a8507ac5b11fa74cff0ece2fac818fce37f409c23332",
-      "daily_sha256": "0208c3641c5f608e6d8736644ac6855dcf6b9b06bd4ae149c0204577ac40be17"
+      "sha256": "9299db73d022aec794f29056616b67d6b00a029aa6ccb980b04586c705948bf5",
+      "daily_sha256": "ca0c92ac57d2dc70eacdb73aaea89aef740a1b7a55e0f819317555c1098b93d0"
     },
     "467571": {
       "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/467571_新竹_24.828575_121.01455.csv",
-      "sha256": "37805c81ef60dd576795f19fe090c292bc00fdd390990a7f41c4a1c8c1aebf05",
-      "daily_sha256": "88cdb9bb6640397f1cd9e4af296b6a56eaf7f6603a572e2c0eac5a552b1abdea"
+      "sha256": "1d01b984e199a8af3add554f35849ace945ddade8c83e7972c91aee5fe44c89b",
+      "daily_sha256": "2b6e229267e3ab2b649f0f13a2d9bb10c90657f8e83bd1151290508530b29c69"
     },
     "C0C460": {
       "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0C460_復興_24.820208_121.352281.csv",
-      "sha256": "8f22b470f4be8c0e3e1169e89cc81951e24040f664308f6d3d5c59dc88b589d4",
-      "daily_sha256": "6631bc1fad88883fb7030215c73739928e00311aa448fa8ea071d0489dc10c7b"
+      "sha256": "26563213a1b5b3b6eeddbd22ab72d9c680574d01135d9673f7821d6d9c312d15",
+      "daily_sha256": "b8784dc1fe472712d51d03683c03a4ba0a9b85172586ef168ed90afee3dd7a17"
     },
     "C0C490": {
       "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0C490_八德_24.928708_121.283289.csv",
-      "sha256": "d7bc18d58ca94b206f9a5d5bb496e072da9dbe31517918999a40e493de6dd694",
-      "daily_sha256": "f108ee7271efe6f3f3ef9540c15ba7fcbed31a441a10d48604783adbb9db8c31"
+      "sha256": "7448bfba6a617153551479a1459c87b5ae3beaa9dac9f27a06736e29c3ff5591",
+      "daily_sha256": "615acf9e2051abb9faf3c6782b1bceaabd44b0f9e43405e298c31aedd872448a"
     },
     "C0C620": {
       "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0C620_蘆竹_25.084275_121.265767.csv",
-      "sha256": "c2ecc47a14faf7c6859aa80802c0b9074b7f54fa99a75c6dede65bc19f4424b3",
-      "daily_sha256": "7507e0d527e7a5a09fab311f0de21a3be706c76b58b70fd019321c1bed65a1cb"
+      "sha256": "31079bcfc2fb15712f2ffb2518072a225e8130019e35e2eab97927550b4bf013",
+      "daily_sha256": "982b97ea4d567d6612b5bdcccea44f86ca20fdb2b37eb00e200e4448880cab63"
     },
     "C0C630": {
       "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0C630_大溪_24.882853_121.265547.csv",
-      "sha256": "cfadd0d71ce1f8789817aa9135543807914dbf0fab7d87fbf18f793ddd883cee",
-      "daily_sha256": "47a4e24c76477981e2aba880e31fa24fd459653f49e00a73018c7326f77ea85a"
+      "sha256": "b3a36e878097af65560b4feed54ea6d494b2fb25770d464ee99c57e9d32abc21",
+      "daily_sha256": "f08286af1ea8ca2054017211d98be649fca821f169d089590ac28e2ce28fb7a7"
     },
     "C0C650": {
       "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0C650_平鎮_24.897503_121.214636.csv",
-      "sha256": "3b93226ee28a7209ce11032b32e284939efa503d6473eeddfde264bd78297ed8",
-      "daily_sha256": "38e7302461745b4216572a0ee02ab6206399ef4ff460d397e895f1f3963cca9f"
+      "sha256": "82aa42ab4d1a37fe2c73e71af35dd5e617e0fc74ec1a685cf0f0c82c4cfc9121",
+      "daily_sha256": "ccb44e3bd641d405702fcb96474f7e6e82fea08bd74e727e446e9e5473649729"
     },
     "C0C660": {
       "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0C660_楊梅_24.912375_121.143047.csv",
-      "sha256": "50ca4b9f0e98a59f09b31b15488f5d950e8c51e0d7d59292072a38bdf5cf1a5d",
-      "daily_sha256": "b329f55a8ab0777afbbf9660661ce7924268c9410cdbd19f0eaefd0c0a258adf"
+      "sha256": "20aab667e8879758c4ae45d4f44b3d4a81c28d0611863a105a0ba43fcfe747a8",
+      "daily_sha256": "52d3765d15be03487f9e1c6a747dd980f702216d99554e77d925b4a60477275b"
     },
     "C0C670": {
       "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0C670_龍潭_24.870056_121.221389.csv",
-      "sha256": "b4098458d6057cb7052c883e4de230906263b57ee9f7f61413c59f544b725767",
-      "daily_sha256": "2fbd4177b9f32503296893ee4e00c023045292dbf236548c3809ef38913f5aa7"
+      "sha256": "8ab712e62415f44fdf12411241d5497c5904427ef8e8575f3383d5e9f7464365",
+      "daily_sha256": "19885468481e186f869e2222cbe8a813bebb33242d4e6b07bb695cf55af0dd28"
     },
     "C0C680": {
       "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0C680_龜山_25.02846_121.38656.csv",
-      "sha256": "e2e99ae9c2db8ac999650da00ad9d9c3cac65b9c5625c0555655a7ab27d5c1ea",
-      "daily_sha256": "01c08a29c12b87c456a6e0d34fd93c2f9249475059a9d508bae41ac2efceb841"
+      "sha256": "17facd608c905ef30e90fe5863272849e6b84ab58cb66b2a6f75673017f51543",
+      "daily_sha256": "ba11fec8d3a7fba7d4e44b3ac82940503f5fce53285d13530994087cf3d12b9e"
     },
     "C0C700": {
       "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0C700_中壢_24.977661_121.256375.csv",
-      "sha256": "429506b5abfd8b7a409946a265c2d8994696645715239ac339f3e14c147f63de",
-      "daily_sha256": "96752af21b5d1112ae3299f6ddc456b199718c4e82484d2c46a2ef517bdf6dab"
+      "sha256": "9cce2c1091a98e19768c51922e64883b0a8e3f9938d2c29ece1699eb6b3eb6ac",
+      "daily_sha256": "a661a6164acb6fe86f24b6bf8cf37a03cf52ec86f8336b0b2ac674a3bd231054"
     },
     "C0C710": {
       "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0C710_大溪永福_24.892936_121.324975.csv",
-      "sha256": "19ccb5245d9a202a887bcf9087563bf33f254fb7c39fdca8df273b9822d2793c",
-      "daily_sha256": "029bb2b10f417b5aa5df36aeb622c2b0ee7828d6795c962af46551b880a24939"
+      "sha256": "46b4c07671e1a8e968ce21bb93089e421f067cbb70e38d2100d89ffa4efab32e",
+      "daily_sha256": "400530018c8088b8e720de1679a610074bd6b85a8bc41dae7b39b18a4699bdeb"
     },
     "C0C720": {
       "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0C720_竹圍_25.112692_121.239824.csv",
-      "sha256": "b0f7494e8f4099d74a89c51c64e8f12bf88cbb70f6b3ba0b79e66b100961da9f",
-      "daily_sha256": "07d11978aebef4dcfc8b78281239fa67a208b3b5df80dd7bfcb2b9373fd202ef"
+      "sha256": "c0ed72464ea3775885d8d759a3a9b553a695f58959edc64345bb9effc021488b",
+      "daily_sha256": "00ddeda976fa812565d79be03aa5b6146ce4bf42b356d0faa7e0df93bbd9df4d"
     },
     "C0C730": {
       "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0C730_中大臨海站_24.966126_121.008581.csv",
-      "sha256": "a9f14b8a79787a4737fe4711873e56ff9a95879b5e2e204506c47910984685a7",
-      "daily_sha256": "cbbbcf6ef6d3fc00ec647b3978813760b9ae814c16c393fc0b81f232d3c4c85a"
+      "sha256": "3252f4d2914e80fb04510db8eef9999e292e08ed8221242bc5a3ee86c1f88da7",
+      "daily_sha256": "d2b874fd95fcc921816ddfadece45dc73ed178e2677a167179896feca5071a3a"
     },
     "C0C740": {
       "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0C740_觀音工業區_25.064764_121.114856.csv",
-      "sha256": "e397f2575364cc7e6587afbeca6e939ab96cb35cf5fee3b9beb4f0903638107f",
-      "daily_sha256": "06b67876f75bfcce2e27858fda28fc8314169e779cd5877edb5fb7acfce025a9"
+      "sha256": "8b0feaf8dfa8a2fe1049050474cf6a9101f40ba1215853c83f7b3cf070f08322",
+      "daily_sha256": "1256fba542c932903f69e3c9a25be94a715178210bacb4e6a298552a6ea4e734"
     },
     "C0C750": {
       "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0C750_新興坑尾_25.0061_121.0971.csv",
-      "sha256": "d9be2560d8f466a2abaa0fbe48c84b377fa8bcc38a3258434c930ab16daf4632",
-      "daily_sha256": "d0c7698aa22ae54184c02e569a1337f4ac30e26ca9fe1a223a0470d8795a2238"
+      "sha256": "a52d7a39177ec9bd850e745383bc49ca5294d07207ab8973e094ab484ba3b603",
+      "daily_sha256": "b806930a838c3a325f842813d3c2e856e0a9906e8f4a2d7bec7b066fa6c9392d"
     },
     "C0C790": {
       "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0C790_東眼山_24.8284_121.40888.csv",
-      "sha256": "b6ea2eefa464ce35794576e90e0bb024a29f71b6a8faf542c98971279de9c707",
-      "daily_sha256": "38d819bb8c097fcc981e3fb33486a55162dcdbe971bdfc3a327be40abe254d10"
+      "sha256": "9a88931a78af50b14cb76ce388dbbf5f5ea02ab39988fc3597283ebbba785bbf",
+      "daily_sha256": "bf2da6970a09bce32aaaa38339ca0c5baa1f276142fc63492680815bac56c2a0"
     },
     "C0C800": {
       "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0C800_四稜_24.64733_121.4293.csv",
-      "sha256": "ecc82fdb3db5a71a47c5bc5cf8656274d2c370d4dd554e775e2b28527c007cef",
-      "daily_sha256": "4017a1c889c8956a8c445d4e4365146c17c4dc6e61122ae7c608e3037dcbf452"
+      "sha256": "b60e88972e0800d1a4ff27f581f004c55f0d1344d30a58394e43dea5c64b1132",
+      "daily_sha256": "4362546f6fcc2d7f0389d83f55ef580fd99605b5e002b9c8f6fcab7829d86721"
     },
     "C0D360": {
       "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0D360_梅花_24.678347_121.208558.csv",
-      "sha256": "c1895c737023789fbb1dc9df8f8a3524f70d26f800dfacb98d96cdb3d5499434",
-      "daily_sha256": "23bf99d99c2460d0696d8bb4890a6beaae0a2295b691d274de6106654b960d5a"
+      "sha256": "f9277d137fb99f98bf244689ec9b577d0acc594378f40eeb8d3ec0ba4e61f75f",
+      "daily_sha256": "5b77ebc05065d255bc42bffe17730c98b08a09c9de74ce78e716a3d064357361"
     },
     "C0D540": {
       "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0D540_橫山_24.71116_121.11693.csv",
-      "sha256": "0597f0f53d43d93bf175abde2a6773b4b26af1bdfc95a9ce202fbe3bd231938f",
-      "daily_sha256": "3ed2e2f125b0c63ca9e70ef38fc56e61da48fd69f7e69267b8ebe283a50d4a17"
+      "sha256": "503ed203ea47e932fa40bfceb22a3b7f9cf9de6b5f8cf6ce97784ea1b61dfb4a",
+      "daily_sha256": "8ff7ebf5fd3bb5c062619b3a0621767887c279eb9cf5045da0dcf9702d5a36a8"
     },
     "C0D550": {
       "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0D550_雪霸_24.526972_121.11605.csv",
-      "sha256": "b7af9ba1446d7b208ecebe8e0599dbb19c08fc3aaa31e8d7547efb275999870c",
-      "daily_sha256": "09bb54e7f5e04620ec06629abadb50426e97a81b6bf59967831fce19aa5312e8"
+      "sha256": "54a74536c05ddcd01e2b7a03494f0d368e4f6234c07c06fdca4f6d72bf404e05",
+      "daily_sha256": "ea8974fc00c367c116d3fd0985d35c2ea682e490785bef5a05fe1afb34a20118"
     },
     "C0D560": {
       "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0D560_竹東_24.767147_121.057881.csv",
-      "sha256": "652f1d1dfc6eca1fe203c94d21d5eef2afebbea58e2f6f67e7387a6fcb64e853",
-      "daily_sha256": "395b8c05e2778772289c9e64936bc09c3cc9c66bdcab0121b1f7028400214de0"
+      "sha256": "ca24d4bc2ac0a8e09dd989a8b8f6a24bfd3d76c762cf338e51ade115737416fa",
+      "daily_sha256": "f5a5f4b827fa2458bfd85349f88f4f5b618c4b15e8cde1981037d965be747284"
     },
     "C0D580": {
       "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0D580_寶山_24.735006_121.025192.csv",
-      "sha256": "0d2dd6990ea259521332db44eea57ebc84e07d8adffe6aba9d5e8754d1bf75eb",
-      "daily_sha256": "91de3398bbffa76f3fc5c24012102876e259b34adc4350296b660bc5fda4e825"
+      "sha256": "6af9ff586f4a8f1332fcf2fbe76f17d3d009f1065878734ad69dc5f571520d45",
+      "daily_sha256": "00557f9fd932e4c5f670faa8c84be0b690ebef994af0a1954434ebbb5f3aee9e"
     },
     "C0D590": {
       "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0D590_新豐_24.87068_120.97721.csv",
-      "sha256": "47eb6f2eda959aaebf68829fc42141a5cbed9cc99930e9f22881295c8dd4c4f0",
-      "daily_sha256": "3762a97bfbf146c20a9ac670ec967c369e8df0be7839398c8c9986d7d57abb2e"
+      "sha256": "ca8358e844d2b9a7507ea77a9bdd4d36899eec64b260f878756170c5238c0563",
+      "daily_sha256": "83c4f3a4e3257f67f10cb684ad663228ef59c09579e67b46d5bf36ee9f02471f"
     },
     "C0D650": {
       "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0D650_湖口_24.904794_121.043628.csv",
-      "sha256": "895ec2b748068a8105996c0e7083f5487207a34c7854d8e264a8f1d66d289907",
-      "daily_sha256": "a00b46781b26034eea54d640ed6e192884b8615bab18f28f30e3edc970c99d18"
+      "sha256": "ee3fac9cfbcba9355aecfbd3ebbb1f34908a70936f0060447b957dbf877f5b7b",
+      "daily_sha256": "9d7f3255e94c5c0e2d7615ad1e7dcc0c3a4b4dea838f811873f11157f65a57c4"
     },
     "C0D660": {
       "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0D660_新竹市東區_24.798681_120.986942.csv",
-      "sha256": "c9c9e52d88e58885b619cf6c70b33a8713a7599b8c93e05585b7340a97cc9369",
-      "daily_sha256": "e18a45fbcd863a4bc23df5cf9c7a0f27607b64bba236cfda1a6e2d06c36ecb6c"
+      "sha256": "7cc7722960b1aed0de40a44fcbb431cd24404e3b3a41d6bcb9cf1e813aa72f70",
+      "daily_sha256": "0232a6d1cda1e78cad17b3a7d124df7a532ca0983eb48ea125088ab684a9cce3"
     },
     "C0D670": {
       "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0D670_海天一線_24.831986_120.914438.csv",
-      "sha256": "3136c31a17feafbd21b320560fc8616634d93704bdb6d726772852fa3fb47140",
-      "daily_sha256": "32836ec24c5cd009eb26a9662e0d89fb1560308a4686fdddd13a7daf615147c4"
+      "sha256": "488662e6ec74aa2b2bfc4d1a3c580cc53656fc7c16d44a1cca9ae4c4fa6816cd",
+      "daily_sha256": "eb851403576563ab78309fc4019316e2ae64170ec1c8f88dd841f6f943edcac7"
     },
     "C0D680": {
       "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0D680_香山濕地_24.783581_120.914988.csv",
-      "sha256": "0a6de506bd338f92027413deff3f31c908f1f806eb68cf1888dcdbb3de1a3287",
-      "daily_sha256": "ab7f27bf329784b67f86d60c2cd39f316841ca89ccd195a8dcad51d8299a6786"
+      "sha256": "dfbb3662db118b5bd6ff3bdefbb430bd0e9dc184041008fff843e5122a7ac37c",
+      "daily_sha256": "e1950150f0716a55a7e6692341bdd822914fd83c006d1cf894a64d8ba5341340"
     },
     "C0D690": {
       "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0D690_外湖_24.917735_120.968711.csv",
-      "sha256": "3136c31a17feafbd21b320560fc8616634d93704bdb6d726772852fa3fb47140",
-      "daily_sha256": "32836ec24c5cd009eb26a9662e0d89fb1560308a4686fdddd13a7daf615147c4"
+      "sha256": "488662e6ec74aa2b2bfc4d1a3c580cc53656fc7c16d44a1cca9ae4c4fa6816cd",
+      "daily_sha256": "eb851403576563ab78309fc4019316e2ae64170ec1c8f88dd841f6f943edcac7"
     },
     "C0D700": {
       "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0D700_關西_24.7977_121.1732.csv",
-      "sha256": "e51b21648e128868bacfa9f4dc3596d578bd57f3ae1035d3e6b9eca190304152",
-      "daily_sha256": "0867a87ace8903be523458f555bd3956bc1fe09aa1c77acbfd543ce3563a7c32"
+      "sha256": "0ce681ef5ae89e14c0e32e20280938bf28fb4de66e56c1063c4712954bc1a26a",
+      "daily_sha256": "2e3bcc3a2b7cebfafdd4ee0dff0c0ad65b459ca31c6619429099629e7a138002"
     },
     "C0D750": {
       "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0D750_樂山林道6k_24.49999_121.08773.csv",
-      "sha256": "2cd0183a7a2fc4521baa966c78bffd762f4daac6dc984a894361302a85c4f0a1",
-      "daily_sha256": "5c0c9cdb7f9689c1601351be8776b2498cb673389f2539434c95fa4caf7b2b1b"
+      "sha256": "cbc8c78459c6cc37cef2d90aaa7d442cec0865356f3ecde5046bbfbaa59a401c",
+      "daily_sha256": "dbb50af9d585919d8a2cf9df097131f71e46bbf852aa26f1485516bbbc95e24f"
     },
     "C0D760": {
       "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0D760_大坪苗圃_24.5362_121.1108.csv",
-      "sha256": "4dfed26e6627d10a3dd991c5d37913bafbcf6b990b548317295f47584984e621",
-      "daily_sha256": "982ccff756d3c18b3893eff6c69a30f0bf1af541499a070a799bb08ce9ba3af8"
-    },
-    "C0E550": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0E550_明德_24.583486_120.885411.csv",
-      "sha256": "5809d4a05b69f7d4fda92f9642427267c0497ee707190500377501003652ba71",
-      "daily_sha256": "13e20ff2afae00361961f434e8ca19402ca0a785dadf1987eb92fa997fb61529"
-    },
-    "C0E570": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0E570_白沙屯_24.549447_120.696803.csv",
-      "sha256": "14146e97ebe5d213fce1feb7c6fddd4b5dfd308ee9cfe70da755adab546b3865",
-      "daily_sha256": "b143f39fb5d90bc6fdb199b410b4d4e701bc66c8bc46e00a4632377e76b7ce50"
-    },
-    "C0E590": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0E590_通霄_24.471892_120.704622.csv",
-      "sha256": "f215fa538f18011bfa7bfca0d1c8761227727109105df92dcb9d9ec1a6d168c0",
-      "daily_sha256": "203da1d7dab32f48e404cab4e6583407243bc42883798e95ded6bd6249bad23f"
-    },
-    "C0E610": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0E610_馬都安_24.451272_120.930192.csv",
-      "sha256": "a8cc2915a25c03f5f6ad75bfbda6d1f5a438e03a61876e9138594a08ba187d80",
-      "daily_sha256": "585cdf0ce8b3110f056a5e298ceca2aa1cdfae907e3731a62a9c4cd98543d4bb"
-    },
-    "C0E730": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0E730_頭份_24.688247_120.912206.csv",
-      "sha256": "c185db3b189f081298bdc28228325cb3cbd429e26db89ecb6e6021b92940944c",
-      "daily_sha256": "741a1908c899aa99d09fed4bf01ffbd8b25c31b5e47a249053b54bbfb2abab3d"
-    },
-    "C0E740": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0E740_造橋_24.637056_120.864778.csv",
-      "sha256": "f43dd175b519e5b45406c2b04aa6f7b55e4196f873df7614333bf5a9e1acfae3",
-      "daily_sha256": "b9ff3cdb66c430bb319adcde2eea1b5b35d559efa008c86203701bb21d9d773e"
-    },
-    "C0E750": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0E750_苗栗_24.564569_120.824575.csv",
-      "sha256": "9334ca41ca6da7e61ae6fe306dd3882fa8c7eb1222df5566d702fed49789d58c",
-      "daily_sha256": "f8688b941a31ec65ef831a4014eea9e0100d69aa14a523f507d7464e2227eead"
-    },
-    "C0E780": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0E780_銅鑼_24.489681_120.790853.csv",
-      "sha256": "80d4a3155022b71bdc745684133cd4c47c86f809142ca4aacd5fc715efc7a689",
-      "daily_sha256": "0207890e7982246aedd4d7f19b60ad6d987dad5395d600b5d9cfbbb3f9d3a74c"
-    },
-    "C0E791": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0E791_卓蘭_24.3126_120.8244.csv",
-      "sha256": "a35261b7bf5c5e556b0293225ad6b0b81e4a9912747f6dda5c14e949e720d266",
-      "daily_sha256": "bf949e7fb10f4b4e683bd8f2d56103f17fbb103588bbc1158ceca50b620f5478"
-    },
-    "C0E810": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0E810_西湖_24.562947_120.7485.csv",
-      "sha256": "d040dff9955e998bad682489030737af23d38ab45f3bf3f381c77ea61a2939f7",
-      "daily_sha256": "d68aa4501f2043749923e3a356ce53f47cee6241f545160c56011af43f8b24a0"
-    },
-    "C0E820": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0E820_獅潭_24.539133_120.920042.csv",
-      "sha256": "e4d5c513d52c25aa81df95af2ad27fd2c2b49d8ceb658288b252c36a183814ac",
-      "daily_sha256": "1aaf6d5333fcbc4104b51fab3bd986704f3d317cd0c2d303d2131a016aa0fb36"
-    },
-    "C0E830": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0E830_苑裡_24.439714_120.653053.csv",
-      "sha256": "e20698099a0daf8d5fa1a6b0fbb1d483dbdab1a0ecc133e8d5c85536c3dddcde",
-      "daily_sha256": "5640c1938c4ae703654cc7ec152ff1caf2ca224dd09308fcf57e33ce3780c3d5"
-    },
-    "C0E850": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0E850_大河_24.618069_120.948578.csv",
-      "sha256": "c547549fc1969f3ee887a49b6674123b7ea340ddd327bf2c668a68299a064d7d",
-      "daily_sha256": "6e595bb6012ea9c24278ae110aaeb3f81a7952fb8323b012d161e55b7bf7f45b"
-    },
-    "C0E870": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0E870_高鐵苗栗_24.60725_120.826094.csv",
-      "sha256": "3875cb3b2bb34867ca162df37da0e68e2b0c7aa0a13e42c5cb6fb80c6e65d654",
-      "daily_sha256": "f9dc8e317a13a856e2d4b9b0fd8f283a2a1a1e5fccac3da21d48974fdd6aee77"
-    },
-    "C0E910": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0E910_海埔_24.648767_120.772435.csv",
-      "sha256": "eaab0df605e99e4fa7838211d0b734cf9f2f28db7598a259795bed500d532691",
-      "daily_sha256": "ed25f0f8f82062236087da58b3e770b6ce2953901f6b46d925933dd9c96bcf2e"
-    },
-    "C0E920": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0E920_通霄漁港_24.498589_120.673876.csv",
-      "sha256": "05873a69543463110bba45a984f0787dd5004aec3c90b22121778da9ff08f742",
-      "daily_sha256": "f4cb80c65217f2866ec98b16a967293058d248516b20911179897b9dc9a39358"
-    },
-    "C0E930": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0E930_龍鳳_24.700034_120.859125.csv",
-      "sha256": "dbd3afca6a5d7ef1e8a913a72e0aa06bfab0912f9ccc5947275bc87386460bee",
-      "daily_sha256": "f5a780b42f6a3ecece01a798f887503c61934ced39914ac82a77ba08e5f8b275"
-    },
-    "C0E940": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0E940_雪見_24.42595_121.01347.csv",
-      "sha256": "935655f44172c3ec5aee1a27900f7e38e973ece94fd355a30abd98c41e46bd00",
-      "daily_sha256": "b86dfa68fd7a53e266020f7519c2e3b9116bfa3b7384ccf5d861dd68c7ac7fa4"
-    },
-    "C0E950": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0E950_松安_24.39792_120.98599.csv",
-      "sha256": "62847e7b206a976f5364b334e4bc487033f60627c222377a926579d0e34e563a",
-      "daily_sha256": "433612d9a3d76893d5ddd49c91049aecdbe0d0fc02957024f81f9d9567896611"
-    },
-    "C0E960": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0E960_觀霧分站_24.505781_121.113921.csv",
-      "sha256": "8324df1a25b5e4d1aa4d72707904702cebdf33ff06a47ebf62a39dc6afe8a6d7",
-      "daily_sha256": "a5ec48e2be14c27bfcb9e5e8c361cec8e7e3bd04f657d9908e77825c1ed27637"
-    },
-    "C0T790": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0T790_大禹嶺_24.186117_121.316086.csv",
-      "sha256": "3d48554efd7f75ddcc8c8ef8b7104ddc28e5478446a4b2c2e491a85c5c14bbb9",
-      "daily_sha256": "7af21a53f806be035c3173045ab38b4da8e18f82bcea638763109e07323485c8"
-    },
-    "C0T820": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0T820_天祥_24.179597_121.495639.csv",
-      "sha256": "2b9fbb508e29a5fed671615c26d216f0befb931aff942e9584d3f78482e7af29",
-      "daily_sha256": "105cd3b87ff908e5a49f9416e0f1f9deca04a8f96964d62d0ece0a0c30882710"
-    },
-    "C0T870": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0T870_鯉魚潭_23.935639_121.508944.csv",
-      "sha256": "5157a15c8be47ba19c8f560754eb61be36dae9f6d5e56239c73a1da398a1cda2",
-      "daily_sha256": "049a678ac005318fddebb5eafcab1090853bb67d3741ccda6f2bf6738d6c9f58"
-    },
-    "C0T900": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0T900_西林_23.8119_121.441458.csv",
-      "sha256": "f535125ee7aa61eac7008fa9db059af32d501a2083dc780385fb31ecdcfc129f",
-      "daily_sha256": "5747f4b94a8281450905f563dc51f69aa86136984fc440afea11f243ea5359ca"
-    },
-    "C0T960": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0T960_光復_23.660694_121.424964.csv",
-      "sha256": "e566738377f7d4a0cf95f62fbb71644c193e75fa246a7c531948b7fd0bd45e36",
-      "daily_sha256": "c84376c7b6f1b5b24a70e255880ba2ef01c93a269da6d3046e96907b90849f3f"
-    },
-    "C0T9A0": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0T9A0_月眉山_23.809928_121.539828.csv",
-      "sha256": "3ccee12107153bfce67bd2d535144c90a341528a860ce3b90cddcb130e08d36a",
-      "daily_sha256": "659dfa9abc94e2fa87c1f9b4708d6be3212612a81f8796db45292171432bd68e"
-    },
-    "C0T9B0": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0T9B0_水源_23.991861_121.537169.csv",
-      "sha256": "7e7cfa2c0a690946d1efb4d22ba87e46feddeab2946bc54732707d6b369a152f",
-      "daily_sha256": "7f312f5224094e149fe14f0605692f682e746626c8d3a755d11541c602765c6e"
-    },
-    "C0T9D0": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0T9D0_和中_24.26676_121.74103.csv",
-      "sha256": "9f29f5fb85b1466a384ab6f7c20b2a81a40b1644f0647ef88ff8f441cde45aec",
-      "daily_sha256": "3834fe258fdc383feedcd63c4e3443927ebfde335c30a50c0a9b79a33fc52f51"
-    },
-    "C0T9E0": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0T9E0_大坑_23.880628_121.581981.csv",
-      "sha256": "4947051055d117532c29f1b3f42bb2023eb7aa461a09fe14d91cab3ab41630d2",
-      "daily_sha256": "ae4ae8a7002fc36cd410c5bde0646c41f593b8c02b2959bfce950d42c883dda8"
-    },
-    "C0T9F0": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0T9F0_水璉_23.797131_121.542514.csv",
-      "sha256": "cc346e3eb0f09198b98cc3e60afc7cb445e200ff075b428aac334e9f4a3ad4d6",
-      "daily_sha256": "fb5dc6857863a36448d0f7099a0e8be374a92bedbcafce69e33cd7c1f65bc6eb"
-    },
-    "C0T9G0": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0T9G0_鳳林山_23.735269_121.420131.csv",
-      "sha256": "9ca7ab75c196fe364fb3afb1d857184e67edb9e4a96c66dabeea7b74e96a0144",
-      "daily_sha256": "7760ff5ce8769cee5e30068ca58ee8ea54a07e509e0a66958c13b39f19c7d2f3"
-    },
-    "C0T9H0": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0T9H0_加路蘭山_23.682947_121.5274.csv",
-      "sha256": "b7218d8482cc8d11632a15ed1dc68ad386c8d4c409acbe111694c73b868fa439",
-      "daily_sha256": "bea9ee1baf896ff8e717a849d1f8d55d652b3aaa31d5aa179a9d51795cc1ef91"
-    },
-    "C0T9I0": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0T9I0_豐濱_23.583897_121.514806.csv",
-      "sha256": "63372fd6869700b99d96005eaeee3f40eca7c4df4947b35f2fde8a210ab2dc31",
-      "daily_sha256": "dd4a308182238964538edce2613781911a3a5ede68b4c947be73721787740fe7"
-    },
-    "C0T9M0": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0T9M0_靜浦_23.455167_121.495028.csv",
-      "sha256": "b81fbf339241bd8ade42903522eb0617111ca3d30fb591c53a8c92a7d8e1f9ec",
-      "daily_sha256": "e92e86cd2ba34be1a0268bcf6d9d71dda92c2f74bdc1bb93208ed68e98979c3f"
-    },
-    "C0T9N0": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0T9N0_富里_23.171639_121.249378.csv",
-      "sha256": "da3bee33591685b596cfd8a9bd2ac857db4c83aee3a0de5b3588f1a72ae87c4f",
-      "daily_sha256": "98ee15fbd8757d432a962144b49f121f8e7403b9bbb0979b32e82cef2335d43a"
-    },
-    "C0TA10": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0TA10_花蓮漁港_23.995322_121.638331.csv",
-      "sha256": "33aa566576af75dcbecce1a25d89774dfc56c0acd64400c52e332e1d2e198e79",
-      "daily_sha256": "4a95c4b58e05e492997e954569215ce34e265a1a0898b809c469c3839be99506"
-    },
-    "C0TA20": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0TA20_加灣_24.082025_121.608944.csv",
-      "sha256": "1e665115298d7980f62385915c02e466ab15f2e8204082148ec03b26c257e2bb",
-      "daily_sha256": "23ae509be39846582394ce0eb226aa2da06dd0b9992d3f2363e24bef35dcced8"
-    },
-    "C0TA30": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0TA30_鹽寮_23.845606_121.592664.csv",
-      "sha256": "1752c5ea9c0b15174d57615ff2d4f2aef8252a4cc29a87e06a6fceeb2d93a436",
-      "daily_sha256": "6f967ad58a135daac39b4f93857d4cca3922f0de09648c909ae92ab10a8b91d5"
-    },
-    "C0TA40": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0TA40_秀林_24.302864_121.731144.csv",
-      "sha256": "19ebceac0da5a53d4d64e695b55bd2a314b2eec1c47b0c9beccea40dd271765f",
-      "daily_sha256": "3019435e4954cddb2df84b1b558b005029369758e9156b67a6332b1c3fbf21a4"
-    },
-    "C0TA50": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0TA50_和仁_24.241394_121.712472.csv",
-      "sha256": "4c92a745e1d1c8514233944a447817a78055db0fff019acc0c8813563470e583",
-      "daily_sha256": "318578d1399c9f9ba278f8fc9d41f954a4f59c5c7a3f81ca5124bce7a06321c5"
-    },
-    "C0TA80": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0TA80_立霧山_24.183258_121.641899.csv",
-      "sha256": "161937882ae106929cbd13080345cbc812a0e6805f8e1381d045140b531cd532",
-      "daily_sha256": "ca93db6ca9afafa54ee645b2b7e204586e4ed03f3271eced59d1a63d4e6c1dc5"
-    },
-    "C0TB40": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0TB40_崇德_24.166144_121.657414.csv",
-      "sha256": "f3387425b39e49aad431f42fe9dbeda9f4a546d50eb9344fa90b3f2807524861",
-      "daily_sha256": "12001c7d91fa10d41b8ef4ae94eff67e102c10b16c80ec6285f2b7f91104447a"
-    },
-    "C0TC00": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0TC00_磐石_24.015008_121.395456.csv",
-      "sha256": "f4b96400d31f2755f595ae8f73dc4f202cf9b9db923a83164e9220a15a4f708f",
-      "daily_sha256": "6ca20e42115cdf2dd40d98391450f96b45eb071ccc347b7d8ff2afdaa711f760"
-    },
-    "C0TC10": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0TC10_西林林道12.5K_23.829641_121.41233.csv",
-      "sha256": "f68081c06b6ef6cc54cf167df56b456728fe6dadb0da75b8f6a4bf78ad6af205",
-      "daily_sha256": "5695524f033170e1fe8f8a7f93ea3c9d0282eed76b1589e0ba9992c4e67bf98f"
-    },
-    "C0TC20": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0TC20_光復林道16K_23.66701_121.36949.csv",
-      "sha256": "a177b19ef8d1d4b8300c9e6db89ddd97da805f8f8b957a1bce08746a2092b06a",
-      "daily_sha256": "96838aae9d27c6c53d1aa8369c467b09739db685189e6e708361408b7335b7d6"
-    },
-    "C0TC30": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0TC30_虎頭山_23.52849_121.33992.csv",
-      "sha256": "059ef2cd4597c4618095e3b18d26c56195d2ed68f592b470a1917579c48e5b71",
-      "daily_sha256": "6a7ed53ee8da50ece66c0aa4b7bb20ae21e45910ae4a8bd31f49935ef8d54276"
-    },
-    "C0TC40": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0TC40_新白楊_24.198205_121.43296.csv",
-      "sha256": "e0ff20188cca58ba84b3eb22195dc9d60209e7d4ffb5c541d7eaab73ef3b16c7",
-      "daily_sha256": "00b3e16e341cd53aef8a76e2aab805442760837d72eab4b961707ff749e11ae5"
-    },
-    "C0TC50": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0TC50_綠水_24.178416_121.50795.csv",
-      "sha256": "2ecddf0dd6e01f690025242215f8cac6a9c27a4df8d1a374d284386a87ff26aa",
-      "daily_sha256": "fd58e49d440abe45e36f594441ddbb3fd6f99bfb76cb9b2d1e28cd68949766e5"
-    },
-    "C0TC60": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0TC60_王武塔山_23.721627_121.343577.csv",
-      "sha256": "70374f237d329b291096bdb287fba876e929ccd6bacb90d2dc31f2c90d0d9d2a",
-      "daily_sha256": "1fbbbe01643ee1280221bb968dd8011e4910fffbcccdac231be82b5c1c845ea3"
-    },
-    "C0Z020": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0Z020_明里_23.208717_121.262342.csv",
-      "sha256": "8de363093fb340785291acb9c26b1464fc8c10a24117a351428b9d71d7c87de8",
-      "daily_sha256": "ae9a3760c87bbbee0e2c00e01f46e25707357ab47b571db0c5a3aeb90efd3650"
-    },
-    "C0Z050": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0Z050_佳心_23.34567_121.21316.csv",
-      "sha256": "faf8c34e317e41ef1c1943e43f3d858110b5993907ca8b2890bd87c41be4117a",
-      "daily_sha256": "44886d50d1e0dff0a9af970432a23088bf643b48ffdc1e224a8a4955287ce293"
-    },
-    "C0Z061": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0Z061_玉里_23.3215_121.339656.csv",
-      "sha256": "ba59bf597bc7a26dfbebe878a7ac301d4e22bf56aabf25c595663ae1cac9ea0b",
-      "daily_sha256": "e774321c1921563e66f1b884cfc9db23d239651fae2ba5d8903e3237847b23a8"
-    },
-    "C0Z070": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0Z070_舞鶴_23.46811_121.37407.csv",
-      "sha256": "cc1629c89bdb53ccf06b0c838267bdb48a45724ed2049c27c1d104d30f393cf7",
-      "daily_sha256": "2a864670fba221a5861874c8739c6ba8eed529cca76cc59232fcc2f6268a074c"
-    },
-    "C0Z080": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0Z080_富源_23.587642_121.378225.csv",
-      "sha256": "79ecf6e464504d849ee78f1204b334bd2756e0990ed2f6fd4b479ce72416b4af",
-      "daily_sha256": "6abd6db02a2041d1cf5aae29948a21933bdbf85c95618343e3f2e7e27e9c0d6b"
-    },
-    "C0Z100": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0Z100_東華_23.89525_121.549833.csv",
-      "sha256": "f78bec78bf4841ef7cb2611538c095e16e0a63e73b30fe2718627aa682457dfd",
-      "daily_sha256": "ebfd8113c30077920ffb253b9870d244acd13daae64683f1a7e5d84cf5ad2108"
-    },
-    "C0Z150": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0Z150_吉安光華_23.930925_121.595153.csv",
-      "sha256": "b75492a8f1263d740d0aacec817c272a2e8e8a362aec9a0b72c7012fdd3a8a3d",
-      "daily_sha256": "94d927ff40023be5791493f7a5d5acd38677fa2a43f23f0bcadc4b071a3bb572"
-    },
-    "C0Z160": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0Z160_鳳林_23.746114_121.453411.csv",
-      "sha256": "1189804c96c39adcb1196e9839b9a9385d0b6afccfcbd619741bc736c15fd8ca",
-      "daily_sha256": "19a6bb9da8f16d5877e7cfb729e2720c42c2e27ea7e86ec95ee502bc4934645e"
-    },
-    "C0Z170": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0Z170_卓溪_23.3443_121.3029.csv",
-      "sha256": "72703ba1c19284f0650a9c3975ed8696ef5a81ffdf1329786edf4b86590253d3",
-      "daily_sha256": "8d3f0c12356eaa606812fa836567c229e3b70dc6e736c87d6cde6cd005466d7a"
-    },
-    "C0Z180": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0Z180_新城_24.040486_121.604878.csv",
-      "sha256": "f86a64979745263ae21bd19d686e61ad40383caffccdddee1ac2b143b2211d1a",
-      "daily_sha256": "f8f630c073c913e60ba316da6cca46470b0beb71d0c4f3b506d222965ee25a24"
-    },
-    "C0Z190": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0Z190_富世_24.14743_121.6297.csv",
-      "sha256": "adbfa8e714580479a092238b6a0c57062468b328cce56383ab2faaa6d154b947",
-      "daily_sha256": "f53ba4c8e770dac5c4f7b7b727deeef1a0d3cedbe081eec0dec61056eaab9dc1"
-    },
-    "C0Z200": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0Z200_萬榮_23.709219_121.420106.csv",
-      "sha256": "52d5526f5206e6c4192d2676e3f132764487a355e2d9ad6b5570f84d688e8809",
-      "daily_sha256": "966c625684282826eee42069f6f6044b8c3ba263e51b079c44e11ef36ae88980"
-    },
-    "C0Z210": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0Z210_瑞穗_23.5239_121.39021.csv",
-      "sha256": "670230c89ef0fe9ef5b8ffe7a8299f32eae68546b315c2b844aca6002c4689ee",
-      "daily_sha256": "8c7abe931427e8963682ed6f8eaea1ee9aaab6d389e5966673d6bb8cf8a458c6"
-    },
-    "C0Z220": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0Z220_和平林道_24.343922_121.656317.csv",
-      "sha256": "7e735d9397f1cdd6ab906862002d64e4c1c0c432c4898818d19b8f5de357937a",
-      "daily_sha256": "225960e515d9dd07bce747e54bc9e348bfedaaab3dbcd0ffbf794d5c0c91a714"
-    },
-    "C0Z230": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0Z230_和平_24.30717_121.77007.csv",
-      "sha256": "31c1d46c46e2d1ce9b777e2d27c5a6497a1a3257c4fc5709bf06409c98ed66e0",
-      "daily_sha256": "6c809547396fd576cea41e9927075ead15711b166881761bd5b2c0731b07587e"
-    },
-    "C0Z250": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0Z250_瑞穗林道_23.49284_121.30688.csv",
-      "sha256": "5340bd04561a4c20cd508acb88ca5661fd625ace1e847dfe34d6f136da4df4d5",
-      "daily_sha256": "80a8d6cdc45222924c5387b2db2b3c3a35b46f19fb2f0a478b57482bd66d2641"
-    },
-    "C0Z270": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0Z270_蕃薯寮_23.73835_121.540108.csv",
-      "sha256": "e24ef7dcb9a20c43c79dcb9118fdf36c8cb0989199549c0aa642f37b33761192",
-      "daily_sha256": "16e1e2ee00b97395cfdcf84cb9768024782034ec2ec89ff7aba585d882b18d1b"
-    },
-    "C0Z280": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0Z280_德武_23.47426_121.41071.csv",
-      "sha256": "8b0cd1f68548a413d67d7b4d778f2072372544347cbecb5025f2b2df2170ffee",
-      "daily_sha256": "7217cc4968df6a841e4581a3c5de091e46b06ce284d6bb861d5c9927bf241915"
-    },
-    "C0Z290": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0Z290_赤柯山_23.36893_121.38293.csv",
-      "sha256": "33a55d408af6b7febf6cf6df431d82827f40316e5d9cfec7d9fe0baff3c0897d",
-      "daily_sha256": "ba44aad51d1fbce9da56a680e4bd624a9232ffa671be0664ed4c3e637f31e9a9"
-    },
-    "C0Z300": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0Z300_東里_23.26853_121.30547.csv",
-      "sha256": "948804cfc473350c6e7f8b3ddd42b7c7794b40b78bfd1a6b983265c49a86d39f",
-      "daily_sha256": "cd8fd4b2ccbccc9802fc2a6d0c7b7d05c527bb6b55eb8df801ae87160ad3506d"
-    },
-    "C0Z310": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0Z310_清水斷崖_24.218294_121.689142.csv",
-      "sha256": "e4d84021705d2807675324f61e328952c5e382bf6fd394bc81a77b1690ec6df8",
-      "daily_sha256": "b83175092349afe1e2e2d26847560beada638e80b19adb44b5aebdec247923a4"
-    },
-    "C0Z320": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0Z320_清水林道_23.27125_121.188272.csv",
-      "sha256": "d40145548625c962589bce866fded375d8df0d30372e9a6c04e6afd945531419",
-      "daily_sha256": "ec0303831548f53386757a8f03bf9bbc2e118f2f329cab0a745fc07de242a8cb"
-    },
-    "C0Z330": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C0Z330_安通山_23.290728_121.348528.csv",
-      "sha256": "ca6b7c0f62ad27b6d17af5b6adf62d6693f884225ef9956ef34f447d6a0f50de",
-      "daily_sha256": "20969b35d21f83f88f409acf8e4a6df27eaa42285a0078517855290e277ed5a6"
+      "sha256": "aa3b3fe2a6cb866de62541c519923a077a0a5487ff6757aa9e86b04f1f2c41e3",
+      "daily_sha256": "5adce3b59428c7e4441b71be9dadd7a0d4e3df05348d4e4f1afc8ad1156191aa"
     },
     "C1C510": {
       "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C1C510_水尾_24.940081_121.087161.csv",
-      "sha256": "2e9645cb615d00a033fbc8482312ab0f575075510cc28d40637cca8d68a3f670",
-      "daily_sha256": "8c9c2f3298f77ad275e0ec27f90e09d227c872fb45262801f857efee75b27825"
+      "sha256": "ec49bebdf83c7d316ee7a083c24a7f226afaf36bb6dd8c5bc8ebe97867815ca0",
+      "daily_sha256": "d895bf1b81b509fb106b1704cbc1f122f682d2942aa6bf30570c64cae459c083"
     },
     "C1D380": {
       "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C1D380_新埔_24.84745_121.03834.csv",
-      "sha256": "efef8ddf342703ac92fc0f3a365777fd0c2ae578ec5797f42f8993e446fce74e",
-      "daily_sha256": "b955a240875369fa705b34338fd36b4eb71e75189d52d4f43aedead7f3f6da0e"
+      "sha256": "c45c4ba3647d132afb2d1773c90574f0125a86360f4c376fed820a3ef64e5332",
+      "daily_sha256": "0954f4c827f2106926913c0e17e8a4c9524f1f8cead17ba3f5846425baca155a"
     },
     "C1D400": {
       "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C1D400_鳥嘴山_24.71909_121.28387.csv",
-      "sha256": "d1005bd00838be68849dc4e6950161c74d0cd2308a771239afb652f9820e1382",
-      "daily_sha256": "6b97b991b7217332dfe70f22199288cc6665acea4d14848c61817f4dbffb25f7"
+      "sha256": "9d419047d04ecf58fd1c7867979f0d600be2eb9dd54711f9699a6483798d9b10",
+      "daily_sha256": "500aa9bb85deeb0344bfd75a3fe69f373b136d5b4c28bd1d68e3b335a066a15d"
     },
     "C1D410": {
       "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C1D410_白蘭_24.579364_121.079947.csv",
-      "sha256": "643fafe13ccb7a13529b534a8e4b0e8ec38b0ba0dc3d2e08f3b44e7b841033f5",
-      "daily_sha256": "5c31fbf4158862585c0e5ec28759d838412ffab0780e4c8eccd8e21ef4e4805b"
+      "sha256": "93de29cd8157c07bfeefa4191bb12736d1dcd50ce6dd58cd48ed3a2423e759e4",
+      "daily_sha256": "24f47d377079217d3c3b9a4d97465de917cdea69cf0f486fc239b81e1057c8cb"
     },
     "C1D420": {
       "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C1D420_太閣南_24.632808_121.160575.csv",
-      "sha256": "e2e3b92351b744bacc5e685088389dc9ced5f99e4df2f7c97d7c03bae61484a3",
-      "daily_sha256": "4fa2d78f6c0567eec025b80d13c903a066f398408f2d9426d0e086a463a5097e"
+      "sha256": "8f44809043153615b5044fda6f7f99877a0bfe50f0e9fd48199a55f96650f1a7",
+      "daily_sha256": "adf860958d64e87e2f027bf99deced6a19d67e4fae81b344c644002fb19c4825"
     },
     "C1D630": {
       "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C1D630_飛鳳山_24.766464_121.119178.csv",
-      "sha256": "854b18ce67f8451a2b92d85174313fcddac054104e294336030df93e7b52b709",
-      "daily_sha256": "a558683fec41d489ef346cac588439bdbf83704682016f2cf411a76b8360e27d"
+      "sha256": "791e51f9438e564f7f87537601ac1d079fad1dccbc31442e256224741d318058",
+      "daily_sha256": "d99a9abb11c0ae8174dec7144d5d0b012064802dc90f582acda7b127e7e17c48"
     },
     "C1D640": {
       "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C1D640_外坪(五指山)_24.644447_121.090961.csv",
-      "sha256": "e3e4bf13316c4ff68811dbfe63dce9e6579a8c883dfb040ac9d037a2217e703e",
-      "daily_sha256": "b027584895d071e7643cdf50e3fc103c36bd3db87cb5f34f3a397ff77613374e"
-    },
-    "C1E451": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C1E451_象鼻_24.368617_120.940228.csv",
-      "sha256": "dc910a8e9a4a5d043d2825956b0d292bebfea7bfed418da04ed5852d1ec08f28",
-      "daily_sha256": "9384c2ef13ae3b06f99e4a9b055cbbe533e66c128f0557e7249eb0b01ba54ca6"
-    },
-    "C1E461": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C1E461_松安_24.397972_120.986022.csv",
-      "sha256": "62847e7b206a976f5364b334e4bc487033f60627c222377a926579d0e34e563a",
-      "daily_sha256": "433612d9a3d76893d5ddd49c91049aecdbe0d0fc02957024f81f9d9567896611"
-    },
-    "C1E480": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C1E480_鳳美_24.554803_121.034747.csv",
-      "sha256": "942826dd9f78b94ba8fcecab31d355e22479f5a493a803290534b17454b29409",
-      "daily_sha256": "02ecd60fe91f9b39c6098129c8a2e1dbd4e0354c48dce80fb3243e78418ec3d6"
-    },
-    "C1E511": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C1E511_新開_24.347703_120.827019.csv",
-      "sha256": "effffb5b82375bc784818944606c51036ed1b5c573fd5841a9401f143dd9006f",
-      "daily_sha256": "518e030359f89d962073e95963a16958d86874ed9eb7a05aa2195f6f20f323e6"
-    },
-    "C1E601": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C1E601_南勢_24.572486_120.734842.csv",
-      "sha256": "85802780cc7cc26858214d6f89c45969a0945b2de59eb471c9ab47047fbc159b",
-      "daily_sha256": "a76e4025f65d2e0596a7870ad0ed41537cb98b8c7977be447dd5bd6fb5d0ed4a"
-    },
-    "C1E670": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C1E670_南礦_24.538278_121.002836.csv",
-      "sha256": "ec552598c000517ea696b3f2db72ca404d5a899c7541c7f76e7d2eeb848fe4ef",
-      "daily_sha256": "44f9ccb736b594f0a3f148867500a36cf0e5e01c2e418b742b5a0bf970b51949"
-    },
-    "C1E681": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C1E681_南勢山_24.421669_120.923831.csv",
-      "sha256": "9df6df8ee8549ace64f0011f390d42090b2da92593eae8e41ea431f5723968f1",
-      "daily_sha256": "a6cf38d25f9a1e04de46fbb559078794880de8b1b32a2383f38f3a8ff9f59744"
-    },
-    "C1E691": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C1E691_南湖_24.40135_120.837533.csv",
-      "sha256": "08751e753a5294771ef0eb7d2c4e2061a2bbd93f055afe637937921d92e8a5b4",
-      "daily_sha256": "6c9404b243ca87150c0ff5761a5abb705ff3877b36c1454e6f1e5bb18b50ca76"
-    },
-    "C1E701": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C1E701_八卦_24.491756_120.927619.csv",
-      "sha256": "7094bad8ac284260d5651bac8a3903b555e91ebd07c255f2e2bb780700ce33d9",
-      "daily_sha256": "4e66b59116c27124ea14e7f462db651f95f6c7684c37656f1683fcbdc29eb8db"
-    },
-    "C1E711": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C1E711_馬拉邦山_24.367306_120.901656.csv",
-      "sha256": "9a15df1744bd38243dfa7b934c5e1bddf87242b0c11e06a7cf48a7265b1ec851",
-      "daily_sha256": "04e40431258146f55ef039ef1a6d570b494e79b176cc9904f1d9ae172278f553"
-    },
-    "C1E721": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C1E721_泰安_24.489017_120.968036.csv",
-      "sha256": "1ecbe7b7bd409dbeaa5835cc12c611af4751b97c07a4626bb5659f207536beb7",
-      "daily_sha256": "5c0d54554321ac2476fc9e811df25ef3f0491610bd74491c3cd4a95b56f5da85"
-    },
-    "C1E770": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C1E770_公館_24.526914_120.830806.csv",
-      "sha256": "d343c6a62f7b5c1470caec2ee0bb061f4fa1e047aef0e704f51f843e327eaba8",
-      "daily_sha256": "78fb324c386b9ccd418d3e9f5f2d5ad4034f3a36a9177e2304a2105f0d12b49c"
-    },
-    "C1E890": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C1E890_國三N149K_24.463414_120.680019.csv",
-      "sha256": "002cf3cbb242b9418f09c29290d5759591b9554879d72e1ed3ca4ff6ed42ede3",
-      "daily_sha256": "53d2d58c6b117d9894842955d3a9eedf2de5c8aa0b08a84ea37a339b8529206d"
-    },
-    "C1E900": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C1E900_國一N128K_24.560997_120.844186.csv",
-      "sha256": "2a171bd94c9c4ab39ee5c6ca89e111f7733a59349c497c76f9d4311fdb44c3eb",
-      "daily_sha256": "4572e88c8008bfcde3d3a273c5c718c243cf789c8aeb2d97ab0c09e03d4ed6bf"
-    },
-    "C1S850": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C1S850_豐南_23.122139_121.262389.csv",
-      "sha256": "82b3ae405627fc294e1c69228b08d617d8ccaa2ac1683d6cb73e899a29129ee1",
-      "daily_sha256": "868dcceb988237c83dd44329af3b5c4f9e2e037fc5feff5799f99bc558984791"
-    },
-    "C1T800": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C1T800_洛韶_24.204558_121.453956.csv",
-      "sha256": "9677558ced6015c97eee8e11cc645c8ac0ab5ebc8d6b233b7a1eefb6abb406c8",
-      "daily_sha256": "c27bf794122ed38e399138d9ac5215a0f87f8915cf2c8c6c2d7e30a3a31bdf53"
-    },
-    "C1T810": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C1T810_慈恩_24.192044_121.388386.csv",
-      "sha256": "c4ef8f71e7c270c06d6fc7406cd4cec96070328c1f0030ef50615c348bfdf9b6",
-      "daily_sha256": "000fa1e817dc8860ed63a570cc3bc293d3291b267c7b7877b3e3c6f2d3bfd2fe"
-    },
-    "C1T830": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C1T830_布洛灣_24.17184_121.57127.csv",
-      "sha256": "1cee7bc26361528bea1e8d4c398f7f5e55edae2a45c321ea1577eafc7c3cb51e",
-      "daily_sha256": "715f7c12a1f0823c9c79cf14c93345ab79131a9c64fef0e47baa62950e87eff1"
-    },
-    "C1T920": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C1T920_中興_23.769503_121.498653.csv",
-      "sha256": "d8808200fb02d01ee23805d66548c857149e6dfbe7437dfca9c120b37d672cc4",
-      "daily_sha256": "e4ec764fca97c9041bd718e93bc303bfbc31fa75145e4141215b5816330daa9d"
-    },
-    "C1T940": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C1T940_大觀_23.714206_121.373133.csv",
-      "sha256": "84fd4ac393f588a556458d7b4e43b4d30c2e035ac7935c6622f5c2e7995e4655",
-      "daily_sha256": "895321bfdbd7cc7b9e757c0f62df0a727e7097d2e621e0cefad34abbbce2cc25"
-    },
-    "C1T950": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C1T950_太安_23.666719_121.370128.csv",
-      "sha256": "9b53156966a202a16723e8754ed10c57b53ff13a0c09a6dcbb4c956ea761e69a",
-      "daily_sha256": "0f9f71e1191de05caf11a30d4778015ca215c296f282c93480415f13660acc1c"
-    },
-    "C1T970": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C1T970_大農_23.615233_121.413331.csv",
-      "sha256": "e5059a4781d4fe00de03dbe5106d9eb466b82ecdaa4712b57a3dd5b8dc11b15f",
-      "daily_sha256": "e0717e15957afce6b13af50f664763a66d3b6b96bc03d4932e57980a10bbba71"
-    },
-    "C1T980": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C1T980_龍澗_24.023289_121.411328.csv",
-      "sha256": "46fa0955f52a9912d466c7502e865a0e1a1123d824277509eeaabe3a10412c9e",
-      "daily_sha256": "e91fcab2dfdf0ae8d1578a6bdf967aad9a31f0ed5621fe84bcb003f0091b5957"
-    },
-    "C1T990": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C1T990_高寮_23.394239_121.356808.csv",
-      "sha256": "e9f07b226c898548849b77e0e722b470ee4a145ab405db90d9beb65678559c91",
-      "daily_sha256": "d9ee4b3cbd7f4678645f10d49d7cbaaabb62d50a72cf7cc4754dff92394b9c7c"
-    },
-    "C1TA00": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C1TA00_太魯閣_24.15773_121.6236.csv",
-      "sha256": "49dd5fdf28581ff498e234ebd8669c9cba97aeacaf1c8359169db8c3c7e2625e",
-      "daily_sha256": "b565e47f4b37656f3deb041779f174b0d4c4948d4e4e49e66bdbdc044546e939"
-    },
-    "C1Z030": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C1Z030_紅葉_23.493119_121.338806.csv",
-      "sha256": "71b96daea7f4a4705f0a9d733448968d460db40832b83db67a7c51a06865a492",
-      "daily_sha256": "591acd47fd7a059ea6cf98bb681794fa45518b9a625c339d5e74b95eeadced8d"
-    },
-    "C1Z040": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C1Z040_立山_23.443356_121.327375.csv",
-      "sha256": "e180602244b9bb2848b266898bc93863401717c7f7e8b93ae0096daf5d000a35",
-      "daily_sha256": "10f5b15a2aabff15911626f3f1f064fc0a0286c1dd0839e96609b825fade0512"
-    },
-    "C1Z110": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C1Z110_三棧_24.11557_121.60501.csv",
-      "sha256": "41ab50c62da839ef4d7acfcd68e5901b890341e7a086624a91883aba7d40e0ca",
-      "daily_sha256": "009599e3f3defa1b21ca147e0c6f37fa581e9177db450ffd7f3101dbfe3f5e2a"
-    },
-    "C1Z120": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C1Z120_壽豐_23.870853_121.508081.csv",
-      "sha256": "f78bec78bf4841ef7cb2611538c095e16e0a63e73b30fe2718627aa682457dfd",
-      "daily_sha256": "ebfd8113c30077920ffb253b9870d244acd13daae64683f1a7e5d84cf5ad2108"
-    },
-    "C1Z130": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C1Z130_銅門_23.965694_121.492842.csv",
-      "sha256": "0a3ef7a1416847d30379fb5e2836d5ea69f792dcbbdb30a9432e65fd616670ea",
-      "daily_sha256": "5b0f4617f1991e09fe9a4ab9e996c84a836452124440c1f86acb98a8dd2d7346"
-    },
-    "C1Z140": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C1Z140_荖溪_23.890575_121.45964.csv",
-      "sha256": "8c1dae8e71f5ccbd49ec2be6bbf9d3e4f67ae747e307c01b8d4ef7e8c7519e4e",
-      "daily_sha256": "0619c7668069bcf4abf4fdf3e908b35325122877002bd563d54fb3c2b25278bc"
-    },
-    "C1Z240": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C1Z240_中平林道_23.42115_121.26763.csv",
-      "sha256": "4a240db84759eafa1cae3c5a3e552596f4b7e2f34792942582c6815b01a1faa0",
-      "daily_sha256": "e5d940d6900434f41ae42d84d211dcce497c22441f288cc82d6889e4f2167f2e"
+      "sha256": "6af21848ce6edd331d671135a4e0ffe835671c881d3099df144c9777c65b96bd",
+      "daily_sha256": "89ddfa6b5df238ca7ea472127eac5ae3b84027fd912111b310bcaeb8fa043075"
     },
     "72C440": {
       "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/72C440_桃園農改場_24.950944_121.030583.csv",
-      "sha256": "2512d81d21612d8dcdf6c31a5df24acafe1390ea2254403d42d55ade2b125343",
-      "daily_sha256": "13cf2fed58e3b44784bf3ee3729e00a8a532a22a44d507a8107815dc734ac79b"
+      "sha256": "a5612e1ae7395e785cd295540e327f76a39cd8614834c59d6662e384ac7f4225",
+      "daily_sha256": "3082b9e1b9e04e6522abb1c95f8c4011633713d4362020a64ee36f9c99e57fe6"
     },
     "72D080": {
       "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/72D080_桃改五峰分場_24.612194_121.157167.csv",
-      "sha256": "fe7994262dd2d55ac7e63f7813150b0f352f49cf22c8e3501c2950f70a5a653f",
-      "daily_sha256": "afa9058d0abff328f96d8bec9e01fa41112b770f7fe565e6188eb1fbe2d9b580"
+      "sha256": "fbf009d7a75226e009a0097970262d7b94205bd71bf40d1bd95a4ddcd44a4843",
+      "daily_sha256": "480b1dadd0f1a670b9cfb789bcac8c6b9444eda3e93ecb76de6d12e2c856f606"
     },
     "72D680": {
       "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/72D680_桃改新埔分場_24.834444_121.066111.csv",
-      "sha256": "a7bdaa787a1c0220f26708165856fe422da8ca103ebf4ad502306d2f69a3986c",
-      "daily_sha256": "3da36b9bc148365f1a5a126bc292f3d4ac5a8b32396c8fec7f2e780a75da4115"
-    },
-    "72T250": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/72T250_花蓮農改場_23.975222_121.563889.csv",
-      "sha256": "b3e940f884563b3e530fc0f393340935fa619f52063c85f2d4cb6c1f6fb99aa8",
-      "daily_sha256": "0126c62575f1550dabf327596520ab8399eaf4e62e504e98d2908ecb93665cbb"
+      "sha256": "1752dedb7f39da69a98c8d5f36f4bda30d5e94a0b86895a5a1beb423cf9773d3",
+      "daily_sha256": "db268aacd16a6edb29d117441f8b50616d324f063fbae35e944ebcd673e88b07"
     },
     "82C160": {
       "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/82C160_茶改場_24.908472_121.185333.csv",
-      "sha256": "025ccd4d977f7d3f60eaea0afc98c18381fd6d14db7c0c7713caa81c0b2af320",
-      "daily_sha256": "77b9b1a8301001ce4b4c5430e0b41a96399f7a800c40fefdb8e3d09c43f469ac"
+      "sha256": "65f77f8164777f057f01dd77666c6443f90cabf2836710868c7557fb06845583",
+      "daily_sha256": "d8f452a834a6566510d0237cac8c25524713b2eea072b356efb31c7363c13b1b"
     },
     "A2C560": {
       "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/A2C560_農工中心_24.985917_121.239833.csv",
-      "sha256": "1419107eeccaf600413cb296bca6948b2a571945146c9b0a855e847db0b8df94",
-      "daily_sha256": "cb22b49a7c6496211d4c15fc3862fc0d778d72bbf2b3fafd9a14bf4217dbc51f"
-    },
-    "B2E890": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/B2E890_畜試北區分所_24.527806_120.770972.csv",
-      "sha256": "228b8ade35490ca2efa050872b78fa0049446d1338359f182b8c9405a4415fa0",
-      "daily_sha256": "3e8ed78e29988e3a5aee0dfef86cfa51822c5fe6bbb4924746eb5f715c9c89d2"
+      "sha256": "1ec73c127e3f2bd54d391f3cb3564996f4959c5df2f34459f5ad7211f155a91c",
+      "daily_sha256": "c6986fd226431b46d7da589ec8c0c0a9571e4463a56e757648d9ed8cf3aa781f"
     },
     "C2C410": {
       "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C2C410_中央大學_24.967652_121.185165.csv",
-      "sha256": "df6825a009c6ceb05671c544a04e73e8390dddd7a65be168a31e35bbad81876b",
-      "daily_sha256": "960f7bc1c8ccea085b8e574eb34b5544cd2e747a4712b90e09a79e07ec8510b9"
+      "sha256": "5f00ae101111be013b80f3236f0057fc70e2502cbca1b61dc7dbd804a9c34a83",
+      "daily_sha256": "73a4250b341004a9d7673deac7f84d07fb3f8ddbb3d5fc96faebdb3f8893f9a1"
     },
     "C2C480": {
       "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C2C480_桃園_24.992425_121.323172.csv",
-      "sha256": "a310ce09831abef7b02069552204f4c45df619cb9607aa89344cd7dd8284b2d1",
-      "daily_sha256": "7d8fea73a3e90f18f32816ab76a5980c4701f5169517880d7384828ebf0883cb"
+      "sha256": "3dabf0d5c0ee4cd1fc5e3cffabd0a7a44d056f5c9660b29eb8251ba7cefcdbd8",
+      "daily_sha256": "615e3c3b68d62362a48fe9a0a3486a09345f98ab155800738815dc502b14f4a3"
     },
     "C2C590": {
       "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C2C590_觀音_25.027072_121.153317.csv",
-      "sha256": "dfb6bf52d5e8ead066546a8699030a147ac0229ff9ec62e445b5395e08d3e8e5",
-      "daily_sha256": "547f953d27ee849bf8b3dd49d750697f2aa110463933c64583a2c1c9d2849ac5"
+      "sha256": "8234976babdf8ffe018c284b5bcd860f6b921df4d5018fc7c58a48b49c6e060f",
+      "daily_sha256": "c20de3ed9b5582e7e25e74404b1e1ce6d9da03378622e9801a3047594ea9ccd2"
     },
     "C2C810": {
       "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C2C810_八德蔬果_24.97858_121.28187.csv",
-      "sha256": "f26310d33d53ea7326edb1a22e753d3ebe6e22d7f991b14b513b39c962f76dd7",
-      "daily_sha256": "2db4af8e2343aca1b9cff2787cdf5a3b4df78c963ebaa8c6f3a53c2b517a43e9"
+      "sha256": "a5112347b9b083ae1ed32f41bc24229c46382df3154de1b7e3eeb883988287a0",
+      "daily_sha256": "5b7251fb03e70bc90d7c54267f58cab615e537360f3dddd2ec632a7336d31163"
     },
     "C2C830": {
       "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C2C830_中德_24.981862_121.291344.csv",
-      "sha256": "67165b8bbca35114c30dfb53dd2c82a9bb27fb00ebe77b6d9569e9e4ec133337",
-      "daily_sha256": "c0eb83fca60763773c67014f317433f8d8a85beb1846020d19a96870a30729dc"
+      "sha256": "421999050ec2245234c7302b2ab8340ed49421990da826230b95cbc9a6ec1b4c",
+      "daily_sha256": "22abdfa11f49fa2cfb06805a25ebdd1731bdc0a40a950851d52f1706fcfa3086"
     },
     "C2D430": {
       "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C2D430_峨眉_24.6905_121.017189.csv",
-      "sha256": "5117f3702c2b1b4b25d73c2a3980cd5e9e67cf253cc24448055928d2dbb0ca5f",
-      "daily_sha256": "79fa6a419ed04a43919e3b255f0382bc06576160b7fb4900e460b21bfaf975f6"
+      "sha256": "cbbd22bba7fe187c0283e04fc607904547a75cdebbb7a023d30854413b77c9d0",
+      "daily_sha256": "1f62f7a347c3beda3ca60bf0ac77334d21c2384855bd1563b2162eaf37ebcdfd"
     },
     "C2D480": {
       "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C2D480_打鐵坑_24.849664_121.150789.csv",
-      "sha256": "9b66107bdee500bd015802ca309edafe03fc39d996e623cfddf12e952dc1e875",
-      "daily_sha256": "fb8fb13d5707d7e4952ede55f8ee41acd7da19a0249201cc3e98fb98e067440b"
+      "sha256": "a606bcba89ccf6670cc26f1cc60ddababc4be8a93c394defa447ad162be0dec5",
+      "daily_sha256": "1589ff1876429b614e17f61d1022409199d9bb53bfb953ce44a96c6f142a2be3"
     },
     "C2D720": {
       "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C2D720_關西工作站_24.757275_121.184792.csv",
-      "sha256": "74615978c81aa9e1ccb8daff4ba506eea2a786f2531e96b7d4fc8ea0b499c8e5",
-      "daily_sha256": "dcf477f1dcac538d366b4f8d50ecbfce24bccfa5d2d1d88e83faf71349537572"
+      "sha256": "880f657e6419de1706413a51a2da9f45d8d2a49fe501f70089a205f1dbf2fce7",
+      "daily_sha256": "655cd797b96988681eadce5a9bd62a50530e24565fa7305c5e32a4293834c1b8"
     },
     "C2D730": {
       "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C2D730_寶山農場_24.732444_120.976153.csv",
-      "sha256": "c8c2b56b4009906bda61c067b48dd5599a5dcaf82ca1dcdb824a87f716396825",
-      "daily_sha256": "3f2449f615ceabb175b176cd70b63dd2ea2f04f2b400fab39799afc19a58b5b2"
+      "sha256": "c3163eed4c179beabc06edb4390e5b401c07770997f79e8b528801dee8841229",
+      "daily_sha256": "b8522b5868af2ca9b2f36125490f2b831e69370ffd0dfb6e5a48a4551fb15142"
     },
     "C2D770": {
       "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C2D770_巨埔_24.84435_121.11442.csv",
-      "sha256": "f325974976a5030fad8909a5a66f20e4208d2cff34eac200251d7bdc4fa1afca",
-      "daily_sha256": "a74f95f0f807b57012ab2cb01d22ff85b665697d5260d937f5c3ca3d480abec9"
+      "sha256": "14302f5f6177df9f4112022fcea79445b70823ecd0f750f8601c5839416265e6",
+      "daily_sha256": "eee56895c8e0d599a5df7f781b21b52cacf17b605b09b2bd0da8fa4b35489308"
     },
     "C2D790": {
       "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C2D790_石鹿_24.56551_121.15841.csv",
-      "sha256": "34eac5926e21e57343f4ba7406c602c07084280dc0878bb547c27dbb86ae3138",
-      "daily_sha256": "6b3752d686b1c85d1919ea3f4c6d025b29021ad57ca8d71873e652da1cd5682a"
-    },
-    "C2E420": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C2E420_竹南_24.70898_120.88897.csv",
-      "sha256": "1d0ef2bbe3dd529b6c37ee56f157262d913e3da5a746fcdc341b2b4f22bd969c",
-      "daily_sha256": "bd844fa7b6fd7bdf75e57f7245d073b70290fbb68ecd56545fe7ec7d9b02e49d"
-    },
-    "C2E430": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C2E430_南庄_24.601775_121.000214.csv",
-      "sha256": "95ee0d2f07d5438f244f00eb084b6842c9868e221c23acfeaddccc85691b6134",
-      "daily_sha256": "952bd70a9e5da99459c4dd65c0486db05b528c471fa3b293f19b7c9a41bdf713"
-    },
-    "C2E520": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C2E520_大湖_24.414939_120.870872.csv",
-      "sha256": "ca145b922521dbdf714b6f15d1c3552a3c7ec0a168287f939c2b22180ce2739e",
-      "daily_sha256": "c7861ef2b133799a7e37357e4f815ada5d53f35a24d9a0f34ab49d5bb4a310f2"
-    },
-    "C2E540": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C2E540_龍溪_24.606489_120.783933.csv",
-      "sha256": "e590da1f747cbe9cbc5a80f1823fc79a822fefeea1325bdd6d1ff1404d615e2b",
-      "daily_sha256": "b3f696eccbabbfbf62d9dab69365ad59a96ccaa909a6ed15444109811a0b153d"
-    },
-    "C2E880": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C2E880_三義_24.405478_120.749819.csv",
-      "sha256": "74bc849953b5d651de8045503b554471e9f4a38099c6de06b1592c28838fbfdc",
-      "daily_sha256": "4cb55aa7c2c2332adf6f540990778480a8c878f635f344ff709c2f7964bf6d95"
-    },
-    "C2E970": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C2E970_八甲_24.535811_120.795983.csv",
-      "sha256": "5e598c92119814b98b9a72898b5e3c5469ce3473dfc5596e2cfb7b108267a6ce",
-      "daily_sha256": "edfb2b795378658dc4eb62ddfde7697fac47234369180e86a81ec6d58a4064b2"
-    },
-    "C2E980": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C2E980_和興_24.505319_120.923016.csv",
-      "sha256": "1d85bb192362e310475b3fa112805d6e80b439b6a0f1f55c220fa10d34c21509",
-      "daily_sha256": "673c3584f61eebfff1a9bfcd6d5e4cf3856e6a53259ae40bd9248388be76fc7b"
-    },
-    "C2E990": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C2E990_新坪頂_24.30201_120.8574.csv",
-      "sha256": "07aa502cf4cd9a9befbdd99e53a8ffe40023a812bd810987fe5f5eaa80e7e812",
-      "daily_sha256": "abd95f29d04e5a7f07c70efbaacbd7fddbd57aa52cf2e61a1b5ee925d19d09de"
-    },
-    "C2EA10": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C2EA10_拉庫斯_24.53637_121.02137.csv",
-      "sha256": "15be7c9338f983c0fa1feb83a3c08bb5fa0adb81b0a5d8133f5b145a8492a8fe",
-      "daily_sha256": "28e357c4c8392edac61b08735c804caad9fd69181347741fbff0b8b172f34272"
-    },
-    "C2TA60": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C2TA60_六十石_23.22477_121.31861.csv",
-      "sha256": "d17301bfacf9fc00561761f01d053f6f71b85ac27e80d0e49715957b5db21672",
-      "daily_sha256": "2483eb4fa7b182bc3eb354f560e30fddf4fdb715f122da6c69e784d6f7b64751"
-    },
-    "C2TA70": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C2TA70_赤科坪_23.39885_121.39168.csv",
-      "sha256": "0d5cb4c58d5247e70f09786f919978188ef213f0ae6946a296e96205ad59d300",
-      "daily_sha256": "673947a4ccd8c43de825e69e5bd0d57a5fb5e4998717db9514467cbe09d3bc48"
-    },
-    "C2TA90": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C2TA90_加納納_23.466421_121.359867.csv",
-      "sha256": "f756b7a5d209998032cca686e35c874c09ea04a66fa499813f7b77923a6d5605",
-      "daily_sha256": "53aa60d9f0a61b6127044de2fbce8da9b7139baf751ca1350332fe50caa7a62f"
-    },
-    "C2TB30": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C2TB30_吉安_23.94538_121.54803.csv",
-      "sha256": "044e64209be07f3af8f40981817d3eacb9075c55078bb476ddc8b819ec16373a",
-      "daily_sha256": "2d5b60e50e3d31d5f7b2fc5a7c6bc2e7de441f6d5003b12170cd4e7c8541ec89"
-    },
-    "C2TB50": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C2TB50_麻汝_23.42554_121.39358.csv",
-      "sha256": "1ca4ed85aed2d662e1683e05a637cc3c77c06274ff67f2c159f4078fc0b38912",
-      "daily_sha256": "07302dc6322d86c797ec79bcd461ef4570158d4389da9263c9f8cd01ec6d46f4"
-    },
-    "C2TB60": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C2TB60_南安_23.29818_121.26157.csv",
-      "sha256": "fb4ea2aa52781e37a32cdc410f60d658079aca8cd234d604b523601fe1ebf84d",
-      "daily_sha256": "e2660748af51138280dc51330776320d1ac5d7d2219adb2cd9accf57bed53e3b"
-    },
-    "C2TB70": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C2TB70_達谷寮_23.38_121.35968.csv",
-      "sha256": "06b0854f68746fc82260c4804a10b4f7354c62cf3518d9f0e540ee15425bba8a",
-      "daily_sha256": "50243eb7eb5da539231d315aee9ba265394060ba3475ca1826de34c954c1192d"
-    },
-    "C2TB80": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C2TB80_庄子底_23.71794_121.49438.csv",
-      "sha256": "80772806ac5ed23a2594f1c0cc50d44f9cf1d3f7841589fd5f4c45b2ca85463c",
-      "daily_sha256": "d8190f9c71725c0720144d38d27df1f58c7403bdcb8fbd57c9a51d4a610f16ab"
-    },
-    "C2TB90": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/C2TB90_長橋_23.6874_121.46186.csv",
-      "sha256": "feee6f7144b59dbd4a00aac1de799c0dd9d8cfb0a36819289932a13c78bf2f4f",
-      "daily_sha256": "91b1e585477bc33c909b945bc1662e2d9ab345cbea9e69b4576d68d584ba5423"
-    },
-    "K2E360": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/K2E360_苗栗農改場_24.495722_120.829111.csv",
-      "sha256": "9ad3652544f9d1a7d6541e2c1a40cab62424147b9e033d2f506afb265fe97284",
-      "daily_sha256": "7d4d990bd2cb05b00ca31d4359cdd121c03499a37f7447c48e7bc1704c69a6dc"
-    },
-    "K2E710": {
-      "path": "/home/runner/work/rice_disease_forecast/rice_disease_forecast/ERA5/K2E710_苗改生物防治研究中心_24.422861_120.871833.csv",
-      "sha256": "564ca5c05fd89f6c0860128c605a949f2fd200f1b1e89fae9ee4b09620178f04",
-      "daily_sha256": "00b20adf9e15b6471cf83e320e45e0c058dcb0ad442e968fc8e43c2b45d1a51f"
+      "sha256": "825099ee8bdc8acc31ed9e6b2dd72bd704533ad1cdb274f350a65f9577884dc7",
+      "daily_sha256": "d6c5dc9eca1748571729d63b30e63b9fe2b841286b0be34ffe054ad424c7e603"
     }
   },
   "weather_provenance": {},
@@ -952,10 +312,10 @@
     "models/EPIRICE_BLB/output_contract.py": "1303016ac95e5e93827158541221429f6012821fc516dfb44b840a5c2b601aa1"
   },
   "daily_rows": 40986,
-  "model_rows": 1008,
+  "model_rows": 825,
   "output_status_counts": {
-    "non_crop_period": 39150,
-    "ok": 1008,
+    "non_crop_period": 39333,
+    "ok": 825,
     "missing_crop_calendar": 828
   },
   "station_scenarios": [
@@ -989,13 +349,7 @@
     },
     {
       "station_id": "466990",
-      "scenario_id": "466990_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "467050",
@@ -1005,7 +359,7 @@
       "simulation_end_date": "2026-12-05",
       "reason": "",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "467080",
@@ -1021,13 +375,7 @@
     },
     {
       "station_id": "467280",
-      "scenario_id": "467280_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 93,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "467290",
@@ -1081,7 +429,7 @@
       "simulation_end_date": "2026-12-05",
       "reason": "",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "467590",
@@ -1331,7 +679,7 @@
       "simulation_end_date": "2026-12-05",
       "reason": "",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C0C490",
@@ -1341,7 +689,7 @@
       "simulation_end_date": "2026-12-05",
       "reason": "",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C0C620",
@@ -1351,7 +699,7 @@
       "simulation_end_date": "2026-12-05",
       "reason": "",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C0C630",
@@ -1361,7 +709,7 @@
       "simulation_end_date": "2026-12-05",
       "reason": "",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C0C650",
@@ -1371,7 +719,7 @@
       "simulation_end_date": "2026-12-05",
       "reason": "",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C0C660",
@@ -1381,7 +729,7 @@
       "simulation_end_date": "2026-12-05",
       "reason": "",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C0C670",
@@ -1391,7 +739,7 @@
       "simulation_end_date": "2026-12-05",
       "reason": "",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C0C680",
@@ -1401,7 +749,7 @@
       "simulation_end_date": "2026-12-05",
       "reason": "",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C0C700",
@@ -1411,7 +759,7 @@
       "simulation_end_date": "2026-12-05",
       "reason": "",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C0C710",
@@ -1421,7 +769,7 @@
       "simulation_end_date": "2026-12-05",
       "reason": "",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C0C720",
@@ -1431,7 +779,7 @@
       "simulation_end_date": "2026-12-05",
       "reason": "",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C0C730",
@@ -1441,7 +789,7 @@
       "simulation_end_date": "2026-12-05",
       "reason": "",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C0C740",
@@ -1451,7 +799,7 @@
       "simulation_end_date": "2026-12-05",
       "reason": "",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C0C750",
@@ -1461,7 +809,7 @@
       "simulation_end_date": "2026-12-05",
       "reason": "",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C0C790",
@@ -1471,7 +819,7 @@
       "simulation_end_date": "2026-12-05",
       "reason": "",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C0C800",
@@ -1481,7 +829,7 @@
       "simulation_end_date": "2026-12-05",
       "reason": "",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C0D360",
@@ -1491,7 +839,7 @@
       "simulation_end_date": "2026-12-05",
       "reason": "",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C0D540",
@@ -1501,7 +849,7 @@
       "simulation_end_date": "2026-12-05",
       "reason": "",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C0D550",
@@ -1511,7 +859,7 @@
       "simulation_end_date": "2026-12-05",
       "reason": "",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C0D560",
@@ -1521,7 +869,7 @@
       "simulation_end_date": "2026-12-05",
       "reason": "",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C0D580",
@@ -1531,7 +879,7 @@
       "simulation_end_date": "2026-12-05",
       "reason": "",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C0D590",
@@ -1541,7 +889,7 @@
       "simulation_end_date": "2026-12-05",
       "reason": "",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C0D650",
@@ -1551,7 +899,7 @@
       "simulation_end_date": "2026-12-05",
       "reason": "",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C0D660",
@@ -1561,7 +909,7 @@
       "simulation_end_date": "2026-12-05",
       "reason": "",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C0D670",
@@ -1571,7 +919,7 @@
       "simulation_end_date": "2026-12-05",
       "reason": "",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C0D680",
@@ -1581,7 +929,7 @@
       "simulation_end_date": "2026-12-05",
       "reason": "",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C0D690",
@@ -1591,7 +939,7 @@
       "simulation_end_date": "2026-12-05",
       "reason": "",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C0D700",
@@ -1601,7 +949,7 @@
       "simulation_end_date": "2026-12-05",
       "reason": "",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C0D750",
@@ -1611,7 +959,7 @@
       "simulation_end_date": "2026-12-05",
       "reason": "",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C0D760",
@@ -1621,207 +969,87 @@
       "simulation_end_date": "2026-12-05",
       "reason": "",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C0E550",
-      "scenario_id": "C0E550_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 93,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0E570",
-      "scenario_id": "C0E570_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 93,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0E590",
-      "scenario_id": "C0E590_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 93,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0E610",
-      "scenario_id": "C0E610_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 93,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0E730",
-      "scenario_id": "C0E730_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 93,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0E740",
-      "scenario_id": "C0E740_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 93,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0E750",
-      "scenario_id": "C0E750_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 93,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0E780",
-      "scenario_id": "C0E780_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 93,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0E791",
-      "scenario_id": "C0E791_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 93,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0E810",
-      "scenario_id": "C0E810_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 93,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0E820",
-      "scenario_id": "C0E820_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 93,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0E830",
-      "scenario_id": "C0E830_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 93,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0E850",
-      "scenario_id": "C0E850_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 93,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0E870",
-      "scenario_id": "C0E870_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 93,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0E910",
-      "scenario_id": "C0E910_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 93,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0E920",
-      "scenario_id": "C0E920_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 93,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0E930",
-      "scenario_id": "C0E930_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 93,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0E940",
-      "scenario_id": "C0E940_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 93,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0E950",
-      "scenario_id": "C0E950_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 93,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0E960",
-      "scenario_id": "C0E960_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 93,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0F0A0",
@@ -2793,293 +2021,119 @@
     },
     {
       "station_id": "C0T790",
-      "scenario_id": "C0T790_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0T820",
-      "scenario_id": "C0T820_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0T870",
-      "scenario_id": "C0T870_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0T900",
-      "scenario_id": "C0T900_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0T960",
-      "scenario_id": "C0T960_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0T9A0",
-      "scenario_id": "C0T9A0_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0T9B0",
-      "scenario_id": "C0T9B0_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0T9D0",
-      "scenario_id": "C0T9D0_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0T9E0",
-      "scenario_id": "C0T9E0_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0T9F0",
-      "scenario_id": "C0T9F0_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0T9G0",
-      "scenario_id": "C0T9G0_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0T9H0",
-      "scenario_id": "C0T9H0_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0T9I0",
-      "scenario_id": "C0T9I0_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0T9M0",
-      "scenario_id": "C0T9M0_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0T9N0",
-      "scenario_id": "C0T9N0_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0TA10",
-      "scenario_id": "C0TA10_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0TA20",
-      "scenario_id": "C0TA20_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0TA30",
-      "scenario_id": "C0TA30_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0TA40",
-      "scenario_id": "C0TA40_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0TA50",
-      "scenario_id": "C0TA50_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0TA80",
-      "scenario_id": "C0TA80_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0TB40",
-      "scenario_id": "C0TB40_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0TC00",
-      "scenario_id": "C0TC00_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0TC10",
-      "scenario_id": "C0TC10_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0TC20",
-      "scenario_id": "C0TC20_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0TC30",
-      "scenario_id": "C0TC30_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0TC40",
-      "scenario_id": "C0TC40_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0TC50",
-      "scenario_id": "C0TC50_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0TC60",
-      "scenario_id": "C0TC60_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0U520",
@@ -3539,233 +2593,95 @@
     },
     {
       "station_id": "C0Z020",
-      "scenario_id": "C0Z020_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0Z050",
-      "scenario_id": "C0Z050_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0Z061",
-      "scenario_id": "C0Z061_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0Z070",
-      "scenario_id": "C0Z070_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0Z080",
-      "scenario_id": "C0Z080_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0Z100",
-      "scenario_id": "C0Z100_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0Z150",
-      "scenario_id": "C0Z150_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0Z160",
-      "scenario_id": "C0Z160_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0Z170",
-      "scenario_id": "C0Z170_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0Z180",
-      "scenario_id": "C0Z180_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0Z190",
-      "scenario_id": "C0Z190_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0Z200",
-      "scenario_id": "C0Z200_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0Z210",
-      "scenario_id": "C0Z210_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0Z220",
-      "scenario_id": "C0Z220_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0Z230",
-      "scenario_id": "C0Z230_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0Z250",
-      "scenario_id": "C0Z250_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0Z270",
-      "scenario_id": "C0Z270_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0Z280",
-      "scenario_id": "C0Z280_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0Z290",
-      "scenario_id": "C0Z290_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0Z300",
-      "scenario_id": "C0Z300_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0Z310",
-      "scenario_id": "C0Z310_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0Z320",
-      "scenario_id": "C0Z320_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C0Z330",
-      "scenario_id": "C0Z330_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1A630",
@@ -3803,7 +2719,7 @@
       "simulation_end_date": "2026-12-05",
       "reason": "",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C1D380",
@@ -3813,7 +2729,7 @@
       "simulation_end_date": "2026-12-05",
       "reason": "",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C1D400",
@@ -3823,7 +2739,7 @@
       "simulation_end_date": "2026-12-05",
       "reason": "",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C1D410",
@@ -3833,7 +2749,7 @@
       "simulation_end_date": "2026-12-05",
       "reason": "",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C1D420",
@@ -3843,7 +2759,7 @@
       "simulation_end_date": "2026-12-05",
       "reason": "",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C1D630",
@@ -3853,7 +2769,7 @@
       "simulation_end_date": "2026-12-05",
       "reason": "",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C1D640",
@@ -3863,147 +2779,63 @@
       "simulation_end_date": "2026-12-05",
       "reason": "",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C1E451",
-      "scenario_id": "C1E451_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 93,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1E461",
-      "scenario_id": "C1E461_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 93,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1E480",
-      "scenario_id": "C1E480_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 93,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1E511",
-      "scenario_id": "C1E511_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 93,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1E601",
-      "scenario_id": "C1E601_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 93,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1E670",
-      "scenario_id": "C1E670_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 93,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1E681",
-      "scenario_id": "C1E681_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 93,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1E691",
-      "scenario_id": "C1E691_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 93,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1E701",
-      "scenario_id": "C1E701_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 93,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1E711",
-      "scenario_id": "C1E711_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 93,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1E721",
-      "scenario_id": "C1E721_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 93,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1E770",
-      "scenario_id": "C1E770_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 93,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1E890",
-      "scenario_id": "C1E890_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 93,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1E900",
-      "scenario_id": "C1E900_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 93,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1F871",
@@ -4271,13 +3103,7 @@
     },
     {
       "station_id": "C1S850",
-      "scenario_id": "C1S850_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1S860",
@@ -4301,103 +3127,43 @@
     },
     {
       "station_id": "C1T800",
-      "scenario_id": "C1T800_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1T810",
-      "scenario_id": "C1T810_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1T830",
-      "scenario_id": "C1T830_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1T920",
-      "scenario_id": "C1T920_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1T940",
-      "scenario_id": "C1T940_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1T950",
-      "scenario_id": "C1T950_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1T970",
-      "scenario_id": "C1T970_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1T980",
-      "scenario_id": "C1T980_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1T990",
-      "scenario_id": "C1T990_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1TA00",
-      "scenario_id": "C1TA00_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1U501",
@@ -4485,73 +3251,31 @@
     },
     {
       "station_id": "C1Z030",
-      "scenario_id": "C1Z030_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1Z040",
-      "scenario_id": "C1Z040_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1Z110",
-      "scenario_id": "C1Z110_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1Z120",
-      "scenario_id": "C1Z120_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1Z130",
-      "scenario_id": "C1Z130_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1Z140",
-      "scenario_id": "C1Z140_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C1Z240",
-      "scenario_id": "C1Z240_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "CAW010",
@@ -4585,7 +3309,7 @@
       "simulation_end_date": "2026-12-05",
       "reason": "",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "72D080",
@@ -4595,7 +3319,7 @@
       "simulation_end_date": "2026-12-05",
       "reason": "",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "72D680",
@@ -4605,7 +3329,7 @@
       "simulation_end_date": "2026-12-05",
       "reason": "",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "72G600",
@@ -4649,13 +3373,7 @@
     },
     {
       "station_id": "72T250",
-      "scenario_id": "72T250_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "72U480",
@@ -4677,7 +3395,7 @@
       "simulation_end_date": "2026-12-05",
       "reason": "",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "82H320",
@@ -4699,7 +3417,7 @@
       "simulation_end_date": "2026-12-05",
       "reason": "",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "A2K360",
@@ -4719,13 +3437,7 @@
     },
     {
       "station_id": "B2E890",
-      "scenario_id": "B2E890_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 93,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "B2N890",
@@ -4783,7 +3495,7 @@
       "simulation_end_date": "2026-12-05",
       "reason": "",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C2C480",
@@ -4793,7 +3505,7 @@
       "simulation_end_date": "2026-12-05",
       "reason": "",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C2C590",
@@ -4803,7 +3515,7 @@
       "simulation_end_date": "2026-12-05",
       "reason": "",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C2C810",
@@ -4813,7 +3525,7 @@
       "simulation_end_date": "2026-12-05",
       "reason": "",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C2C830",
@@ -4823,7 +3535,7 @@
       "simulation_end_date": "2026-12-05",
       "reason": "",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C2D430",
@@ -4833,7 +3545,7 @@
       "simulation_end_date": "2026-12-05",
       "reason": "",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C2D480",
@@ -4843,7 +3555,7 @@
       "simulation_end_date": "2026-12-05",
       "reason": "",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C2D720",
@@ -4853,7 +3565,7 @@
       "simulation_end_date": "2026-12-05",
       "reason": "",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C2D730",
@@ -4863,7 +3575,7 @@
       "simulation_end_date": "2026-12-05",
       "reason": "",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C2D770",
@@ -4873,7 +3585,7 @@
       "simulation_end_date": "2026-12-05",
       "reason": "",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C2D790",
@@ -4883,97 +3595,43 @@
       "simulation_end_date": "2026-12-05",
       "reason": "",
       "state_rows": 113,
-      "daily_rows": 16
+      "daily_rows": 15
     },
     {
       "station_id": "C2E420",
-      "scenario_id": "C2E420_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 93,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C2E430",
-      "scenario_id": "C2E430_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 93,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C2E520",
-      "scenario_id": "C2E520_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 93,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C2E540",
-      "scenario_id": "C2E540_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 93,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C2E880",
-      "scenario_id": "C2E880_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 93,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C2E970",
-      "scenario_id": "C2E970_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 93,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C2E980",
-      "scenario_id": "C2E980_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 93,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C2E990",
-      "scenario_id": "C2E990_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 93,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C2EA10",
-      "scenario_id": "C2EA10_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 93,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C2F000",
@@ -5369,93 +4027,39 @@
     },
     {
       "station_id": "C2TA60",
-      "scenario_id": "C2TA60_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C2TA70",
-      "scenario_id": "C2TA70_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C2TA90",
-      "scenario_id": "C2TA90_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C2TB30",
-      "scenario_id": "C2TB30_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C2TB50",
-      "scenario_id": "C2TB50_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C2TB60",
-      "scenario_id": "C2TB60_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C2TB70",
-      "scenario_id": "C2TB70_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C2TB80",
-      "scenario_id": "C2TB80_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C2TB90",
-      "scenario_id": "C2TB90_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 114,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "C2UC10",
@@ -5579,23 +4183,11 @@
     },
     {
       "station_id": "K2E360",
-      "scenario_id": "K2E360_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 93,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "K2E710",
-      "scenario_id": "K2E710_2026_2",
-      "status": "ok",
-      "simulation_status": "complete",
-      "simulation_end_date": "2026-11-20",
-      "reason": "",
-      "state_rows": 93,
-      "daily_rows": 1
+      "status": "outside_crop_period"
     },
     {
       "station_id": "K2F750",
