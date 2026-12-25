@@ -2,10 +2,10 @@
   "model_version": "EPIRICE_BLB_source2023_guide_v1",
   "primary_value_field": "rateinf_new_infections",
   "output_schema_version": "EPIRICE_BLB_daily_v3",
-  "as_of": "2026-12-25",
-  "generated_at": "2026-12-25T05:21:54.555986+08:00",
-  "start_date": "2026-11-25",
-  "end_date": "2027-01-09",
+  "as_of": "2026-12-26",
+  "generated_at": "2026-12-26T05:27:33.941028+08:00",
+  "start_date": "2026-11-26",
+  "end_date": "2027-01-10",
   "source_urls": {
     "calendar": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQPErPqAhitT7baUVl62ZW_jCA8SSuDzuB_CuQn3ddet_udFDtZdVoMacJqH_kx0ksgKjMlC2TpNulr/pub?gid=1654827671&single=true&output=csv",
     "stations": "https://raw.githubusercontent.com/Raingel/weather_station_list/refs/heads/main/data/weather_sta_list.csv"
@@ -913,11 +913,12 @@
   "calendar_rice_counties": 16,
   "calendar_seasons": 31,
   "daily_rows": 41032,
-  "model_rows": 605,
+  "model_rows": 550,
   "output_status_counts": {
-    "non_crop_period": 39553,
-    "ok": 605,
-    "missing_crop_calendar": 874
+    "non_crop_period": 39464,
+    "ok": 550,
+    "missing_crop_calendar": 874,
+    "missing_model_output": 144
   },
   "station_scenarios": [
     {
@@ -965,7 +966,7 @@
       "scenario_id": "467050_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 11
+      "daily_rows": 10
     },
     {
       "station_id": "467080",
@@ -1014,8 +1015,9 @@
     },
     {
       "station_id": "467441",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "467441_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "467480",
@@ -1047,12 +1049,13 @@
       "scenario_id": "467571_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 11
+      "daily_rows": 10
     },
     {
       "station_id": "467590",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "467590_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "467610",
@@ -1354,210 +1357,210 @@
       "scenario_id": "C0C460_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 11
+      "daily_rows": 10
     },
     {
       "station_id": "C0C490",
       "scenario_id": "C0C490_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 11
+      "daily_rows": 10
     },
     {
       "station_id": "C0C620",
       "scenario_id": "C0C620_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 11
+      "daily_rows": 10
     },
     {
       "station_id": "C0C630",
       "scenario_id": "C0C630_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 11
+      "daily_rows": 10
     },
     {
       "station_id": "C0C650",
       "scenario_id": "C0C650_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 11
+      "daily_rows": 10
     },
     {
       "station_id": "C0C660",
       "scenario_id": "C0C660_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 11
+      "daily_rows": 10
     },
     {
       "station_id": "C0C670",
       "scenario_id": "C0C670_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 11
+      "daily_rows": 10
     },
     {
       "station_id": "C0C680",
       "scenario_id": "C0C680_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 11
+      "daily_rows": 10
     },
     {
       "station_id": "C0C700",
       "scenario_id": "C0C700_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 11
+      "daily_rows": 10
     },
     {
       "station_id": "C0C710",
       "scenario_id": "C0C710_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 11
+      "daily_rows": 10
     },
     {
       "station_id": "C0C720",
       "scenario_id": "C0C720_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 11
+      "daily_rows": 10
     },
     {
       "station_id": "C0C730",
       "scenario_id": "C0C730_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 11
+      "daily_rows": 10
     },
     {
       "station_id": "C0C740",
       "scenario_id": "C0C740_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 11
+      "daily_rows": 10
     },
     {
       "station_id": "C0C750",
       "scenario_id": "C0C750_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 11
+      "daily_rows": 10
     },
     {
       "station_id": "C0C790",
       "scenario_id": "C0C790_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 11
+      "daily_rows": 10
     },
     {
       "station_id": "C0C800",
       "scenario_id": "C0C800_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 11
+      "daily_rows": 10
     },
     {
       "station_id": "C0D360",
       "scenario_id": "C0D360_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 11
+      "daily_rows": 10
     },
     {
       "station_id": "C0D540",
       "scenario_id": "C0D540_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 11
+      "daily_rows": 10
     },
     {
       "station_id": "C0D550",
       "scenario_id": "C0D550_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 11
+      "daily_rows": 10
     },
     {
       "station_id": "C0D560",
       "scenario_id": "C0D560_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 11
+      "daily_rows": 10
     },
     {
       "station_id": "C0D580",
       "scenario_id": "C0D580_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 11
+      "daily_rows": 10
     },
     {
       "station_id": "C0D590",
       "scenario_id": "C0D590_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 11
+      "daily_rows": 10
     },
     {
       "station_id": "C0D650",
       "scenario_id": "C0D650_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 11
+      "daily_rows": 10
     },
     {
       "station_id": "C0D660",
       "scenario_id": "C0D660_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 11
+      "daily_rows": 10
     },
     {
       "station_id": "C0D670",
       "scenario_id": "C0D670_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 11
+      "daily_rows": 10
     },
     {
       "station_id": "C0D680",
       "scenario_id": "C0D680_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 11
+      "daily_rows": 10
     },
     {
       "station_id": "C0D690",
       "scenario_id": "C0D690_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 11
+      "daily_rows": 10
     },
     {
       "station_id": "C0D700",
       "scenario_id": "C0D700_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 11
+      "daily_rows": 10
     },
     {
       "station_id": "C0D750",
       "scenario_id": "C0D750_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 11
+      "daily_rows": 10
     },
     {
       "station_id": "C0D760",
       "scenario_id": "C0D760_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 11
+      "daily_rows": 10
     },
     {
       "station_id": "C0E550",
@@ -2371,288 +2374,345 @@
     },
     {
       "station_id": "C0R100",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C0R100_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0R120",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C0R120_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0R130",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C0R130_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0R140",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C0R140_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0R150",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C0R150_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0R160",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C0R160_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0R190",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C0R190_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0R220",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C0R220_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0R270",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C0R270_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0R280",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C0R280_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0R320",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C0R320_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0R341",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C0R341_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0R350",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C0R350_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0R440",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C0R440_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0R470",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C0R470_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0R480",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C0R480_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0R520",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C0R520_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0R540",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C0R540_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0R560",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C0R560_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0R570",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C0R570_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0R580",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C0R580_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0R590",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C0R590_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0R600",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C0R600_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0R620",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C0R620_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0R640",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C0R640_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0R650",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C0R650_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0R660",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C0R660_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0R670",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C0R670_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0R680",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C0R680_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0R690",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C0R690_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0R700",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C0R700_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0R710",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C0R710_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0R720",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C0R720_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0R730",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C0R730_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0R741",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C0R741_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0R750",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C0R750_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0R760",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C0R760_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0R770",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C0R770_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0R780",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C0R780_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0R790",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C0R790_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0R800",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C0R800_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0R810",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C0R810_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0R820",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C0R820_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0R830",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C0R830_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0R840",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C0R840_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0R850",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C0R850_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0R860",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C0R860_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0R870",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C0R870_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0R880",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C0R880_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0R890",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C0R890_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0R900",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C0R900_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0R910",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C0R910_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0R920",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C0R920_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0R930",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C0R930_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0R940",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C0R940_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0R950",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C0R950_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0R960",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C0R960_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0S660",
@@ -3206,213 +3266,255 @@
     },
     {
       "station_id": "C0V210",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "C0V210_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0V350",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "C0V350_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0V360",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "C0V360_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0V370",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "C0V370_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0V400",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "C0V400_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0V440",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "C0V440_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0V450",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "C0V450_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0V490",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "C0V490_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0V530",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "C0V530_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0V610",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "C0V610_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0V620",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "C0V620_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0V630",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "C0V630_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0V640",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "C0V640_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0V650",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "C0V650_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0V660",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "C0V660_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0V680",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "C0V680_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0V690",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "C0V690_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0V700",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "C0V700_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0V710",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "C0V710_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0V720",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "C0V720_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0V730",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "C0V730_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0V740",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "C0V740_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0V750",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "C0V750_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0V760",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "C0V760_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0V770",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "C0V770_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0V790",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "C0V790_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0V800",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "C0V800_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0V810",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "C0V810_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0V820",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "C0V820_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0V840",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "C0V840_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0V850",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "C0V850_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0V860",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "C0V860_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0V870",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "C0V870_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0V880",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "C0V880_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0V890",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "C0V890_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0V900",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "C0V900_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0V910",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "C0V910_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0V930",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "C0V930_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0V940",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "C0V940_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0V950",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "C0V950_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0V960",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "C0V960_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0V970",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "C0V970_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C0W110",
@@ -3739,49 +3841,49 @@
       "scenario_id": "C1C510_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 11
+      "daily_rows": 10
     },
     {
       "station_id": "C1D380",
       "scenario_id": "C1D380_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 11
+      "daily_rows": 10
     },
     {
       "station_id": "C1D400",
       "scenario_id": "C1D400_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 11
+      "daily_rows": 10
     },
     {
       "station_id": "C1D410",
       "scenario_id": "C1D410_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 11
+      "daily_rows": 10
     },
     {
       "station_id": "C1D420",
       "scenario_id": "C1D420_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 11
+      "daily_rows": 10
     },
     {
       "station_id": "C1D630",
       "scenario_id": "C1D630_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 11
+      "daily_rows": 10
     },
     {
       "station_id": "C1D640",
       "scenario_id": "C1D640_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 11
+      "daily_rows": 10
     },
     {
       "station_id": "C1E451",
@@ -4155,23 +4257,27 @@
     },
     {
       "station_id": "C1R250",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C1R250_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C1R290",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C1R290_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C1R610",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C1R610_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C1R630",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C1R630_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C1S670",
@@ -4295,73 +4401,87 @@
     },
     {
       "station_id": "C1V160",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "C1V160_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C1V170",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "C1V170_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C1V190",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "C1V190_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C1V200",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "C1V200_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C1V220",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "C1V220_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C1V231",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "C1V231_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C1V300",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "C1V300_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C1V340",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "C1V340_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C1V390",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "C1V390_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C1V580",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "C1V580_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C1V590",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "C1V590_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C1V600",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "C1V600_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C1V780",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "C1V780_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C1V830",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "C1V830_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C1X040",
@@ -4415,13 +4535,15 @@
     },
     {
       "station_id": "12Q970",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "12Q970_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "12Q980",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "12Q980_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "42HA10",
@@ -4438,21 +4560,21 @@
       "scenario_id": "72C440_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 11
+      "daily_rows": 10
     },
     {
       "station_id": "72D080",
       "scenario_id": "72D080_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 11
+      "daily_rows": 10
     },
     {
       "station_id": "72D680",
       "scenario_id": "72D680_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 11
+      "daily_rows": 10
     },
     {
       "station_id": "72G600",
@@ -4491,8 +4613,9 @@
     },
     {
       "station_id": "72Q010",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "72Q010_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "72S200",
@@ -4516,8 +4639,9 @@
     },
     {
       "station_id": "72V140",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "72V140_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "82A750",
@@ -4529,7 +4653,7 @@
       "scenario_id": "82C160_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 11
+      "daily_rows": 10
     },
     {
       "station_id": "82H320",
@@ -4551,7 +4675,7 @@
       "scenario_id": "A2C560_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 11
+      "daily_rows": 10
     },
     {
       "station_id": "A2K360",
@@ -4585,8 +4709,9 @@
     },
     {
       "station_id": "B2Q810",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "B2Q810_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "B2U990",
@@ -4643,77 +4768,77 @@
       "scenario_id": "C2C410_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 11
+      "daily_rows": 10
     },
     {
       "station_id": "C2C480",
       "scenario_id": "C2C480_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 11
+      "daily_rows": 10
     },
     {
       "station_id": "C2C590",
       "scenario_id": "C2C590_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 11
+      "daily_rows": 10
     },
     {
       "station_id": "C2C810",
       "scenario_id": "C2C810_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 11
+      "daily_rows": 10
     },
     {
       "station_id": "C2C830",
       "scenario_id": "C2C830_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 11
+      "daily_rows": 10
     },
     {
       "station_id": "C2D430",
       "scenario_id": "C2D430_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 11
+      "daily_rows": 10
     },
     {
       "station_id": "C2D480",
       "scenario_id": "C2D480_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 11
+      "daily_rows": 10
     },
     {
       "station_id": "C2D720",
       "scenario_id": "C2D720_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 11
+      "daily_rows": 10
     },
     {
       "station_id": "C2D730",
       "scenario_id": "C2D730_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 11
+      "daily_rows": 10
     },
     {
       "station_id": "C2D770",
       "scenario_id": "C2D770_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 11
+      "daily_rows": 10
     },
     {
       "station_id": "C2D790",
       "scenario_id": "C2D790_2026_2",
       "status": "ok",
       "state_rows": 113,
-      "daily_rows": 11
+      "daily_rows": 10
     },
     {
       "station_id": "C2E420",
@@ -5157,53 +5282,63 @@
     },
     {
       "station_id": "C2R170",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C2R170_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C2R240",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C2R240_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C2R260",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C2R260_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C2R490",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C2R490_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C2R550",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C2R550_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C2R970",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C2R970_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C2R980",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C2R980_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C2R990",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C2R990_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C2R9A0",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C2R9A0_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C2RA10",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "C2RA10_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C2S800",
@@ -5317,33 +5452,39 @@
     },
     {
       "station_id": "C2V250",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "C2V250_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C2V260",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "C2V260_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C2V310",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "C2V310_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C2V570",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "C2V570_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C2V580",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "C2V580_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C2V920",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "C2V920_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "C2W030",
@@ -5387,8 +5528,9 @@
     },
     {
       "station_id": "CAQ030",
-      "county": "屏東縣",
-      "status": "outside_crop_period"
+      "scenario_id": "CAQ030_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "E2H360",
@@ -5407,13 +5549,15 @@
     },
     {
       "station_id": "E2P980",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "E2P980_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "E2P990",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "E2P990_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "E2S960",
@@ -5442,8 +5586,9 @@
     },
     {
       "station_id": "G2P820",
-      "county": "高雄市",
-      "status": "outside_crop_period"
+      "scenario_id": "G2P820_2027_1",
+      "status": "incomplete_crop_weather",
+      "reason": "No weather after transplanting"
     },
     {
       "station_id": "K2E360",
